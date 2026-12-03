@@ -18,7 +18,7 @@ Plain visits to `thisismcg.com` open with a short scroll intro (a spark explodes
 - Visitors can tap "Skip intro" at any time.
 
 ## MCG AI page
-`ai.html` (thisismcg.com/ai) is the MCG AI division page: the four focus areas and the collaboration with NeueCode. It is one self-contained file (styles and script inside). The intro ends on a choice between MCG Agency (the credentials) and MCG AI (this page).
+`ai.html` (thisismcg.com/ai) is the MCG AI division page. It opens on the promise "Tell us the problem. We'll solve it with AI.", then "What we can build": industry examples (restaurants, retail, gyms, oil and gas, telecom, banking, government, healthcare), each with an animated illustrative example and the problem, what the AI does and what you get. The industry list is the `IND` array in the page script. Then the private AI brain with NeueCode (the flagship), deployment options, teams, the assessment, how we work, the four ways to work with us and contact. It is one self-contained file (styles and script inside). The intro ends on a choice between MCG Agency (the credentials) and MCG AI (this page).
 
 ## AI Readiness Assessment
 `assessment/` (thisismcg.com/assessment) is the standalone AI Readiness Assessment for the exhibition screen and phones, in English and Arabic.

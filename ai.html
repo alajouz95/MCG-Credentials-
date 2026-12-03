@@ -5,10 +5,10 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#071630">
 <title>MCG AI · Enterprise AI Transformation</title>
-<meta name="description" content="MCG AI, the enterprise AI division of MCG: AI consulting, AI as a service, AI enablement and an AI innovation lab, in collaboration with NeueCode.">
+<meta name="description" content="MCG AI solves real business problems with AI: smart cameras, a private AI brain built with NeueCode, AI assistants in Arabic and English, automation and prediction. Cloud, hybrid or fully private.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Tajawal:wght@500;700&display=swap">
 <style>
 :root{--navy:#071630;--navy-2:#0D2B52;--ink:#F6F8FB;--mist:rgba(246,248,251,.74);--mist-2:rgba(246,248,251,.52);--line:rgba(246,248,251,.14);--orange:#F29123;--pink:#E94C97;--blue:#1FA7E0;--sky:#7FD0F0;--f:'Montserrat','Helvetica Neue',Helvetica,Arial,sans-serif}
 *{box-sizing:border-box;margin:0;padding:0}
@@ -248,6 +248,153 @@ h2{font-weight:700;font-size:clamp(32px,8vw,56px);line-height:1.04;letter-spacin
 footer{padding:30px 0 calc(30px + env(safe-area-inset-bottom));border-top:1px solid var(--line);font-size:12.5px;color:var(--mist-2)}
 footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
 
+/* hero promise */
+.promise{margin-top:26px;max-width:640px;font-weight:700;font-size:clamp(27px,6.8vw,46px);line-height:1.08;letter-spacing:-.035em}
+.promise em{font-style:normal;background:linear-gradient(90deg,var(--sky),var(--pink) 70%,var(--orange));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero .lede{margin-top:18px}
+
+/* what we can build */
+.inds{position:relative;margin-top:34px;display:flex;gap:8px;overflow-x:auto;padding:2px 2px 10px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.inds::-webkit-scrollbar{display:none}
+@media (min-width:900px){.inds{flex-wrap:wrap;overflow:visible}}
+.inds button{flex:none;position:relative;overflow:hidden;appearance:none;border:0;font-family:inherit;cursor:pointer;display:inline-flex;align-items:center;gap:8px;padding:11px 16px;border-radius:999px;background:rgba(255,255,255,.06);box-shadow:inset 0 0 0 1px var(--line);color:var(--mist);font-weight:600;font-size:13.5px;transition:background .25s,color .25s}
+.inds button i{width:8px;height:8px;border-radius:50%;background:var(--c);box-shadow:0 0 10px var(--c)}
+.inds button:hover{color:var(--ink)}
+.inds button[aria-selected="true"]{background:var(--ink);color:#081A35;box-shadow:none}
+.inds button::after{content:"";position:absolute;left:0;bottom:0;height:3px;width:100%;background:linear-gradient(90deg,var(--blue),var(--pink));transform-origin:left;transform:scaleX(0)}
+.inds.auto button[aria-selected="true"]::after{animation:prog var(--dur,10s) linear forwards}
+.inds.paused button::after{animation-play-state:paused}
+@keyframes prog{to{transform:scaleX(1)}}
+.sol{margin-top:12px;display:grid;grid-template-columns:1fr;border-radius:24px;overflow:hidden;background:rgba(255,255,255,.03);box-shadow:inset 0 0 0 1px var(--line)}
+@media (min-width:900px){.sol{grid-template-columns:1.12fr .88fr;min-height:580px}}
+.svis{position:relative;aspect-ratio:40/29;background:#06132A;overflow:hidden}
+@media (min-width:900px){.svis{aspect-ratio:auto;min-height:100%}}
+.svis canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+.shtml{position:absolute;inset:0;display:none}
+.svis.html canvas{display:none}
+.svis.html .shtml{display:flex}
+.stxt{padding:22px 22px 26px;border-top:1px solid var(--line)}
+@media (min-width:900px){.stxt{padding:30px 32px;border-top:0;border-left:1px solid var(--line)}}
+.stxt.sw{animation:swIn .45s cubic-bezier(.2,.8,.2,1)}
+.shd{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.si{display:inline-flex;align-items:center;gap:8px;font-weight:700;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--c)}
+.si::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--c);box-shadow:0 0 12px var(--c)}
+.eg{padding:4px 9px;border-radius:999px;background:rgba(255,255,255,.06);font-weight:600;font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--mist-2)}
+.stxt h3{margin-top:12px;font-weight:700;font-size:clamp(22px,5.6vw,28px);line-height:1.12;letter-spacing:-.03em}
+.pfg{margin-top:14px;display:grid;gap:11px}
+.pfg>div{padding-top:11px;border-top:1px solid var(--line)}
+.pfg dt{font-weight:700;font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--mist-2)}
+.pfg dd{margin-top:4px;font-size:14.5px;line-height:1.48;color:var(--mist)}
+.pfg ul{list-style:none;display:grid;gap:6px;margin-top:2px}
+.pfg li{position:relative;padding-left:20px;color:var(--ink)}
+.pfg li::before{content:"";position:absolute;left:1px;top:.52em;width:8px;height:8px;border-radius:50%;background:var(--c);box-shadow:0 0 10px var(--c)}
+.bw{margin-top:16px;display:flex;flex-wrap:wrap;align-items:center;gap:6px;font-weight:700;font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--mist-2)}
+.bw span{padding:5px 10px;border-radius:999px;background:rgba(255,255,255,.07);font-weight:600;font-size:11.5px;letter-spacing:0;text-transform:none;color:var(--ink)}
+/* chat example */
+.chat{display:flex;flex-direction:column;width:100%;height:100%;padding:12px;gap:10px}
+.chd{flex:none;display:flex;align-items:center;gap:10px;padding:9px 12px;border-radius:14px;background:rgba(255,255,255,.06)}
+.chd .av{flex:none;width:30px;height:30px;border-radius:9px;display:grid;place-items:center;background:linear-gradient(135deg,var(--blue),var(--pink));font-weight:800;font-size:11px}
+.chd b{display:block;font-size:13px;line-height:1.2}
+.chd small{display:flex;align-items:center;gap:5px;font-size:11px;color:var(--mist)}
+.chd small svg{width:11px;height:11px;color:var(--sky)}
+.chd em{margin-left:auto;display:inline-flex;align-items:center;gap:6px;font-style:normal;font-weight:700;font-size:9.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--sky)}
+.chd em::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--sky);box-shadow:0 0 8px var(--sky)}
+.cbody{flex:1;min-height:0;overflow:hidden;display:flex;flex-direction:column;gap:8px;padding-top:4px}
+.bub{flex:none;max-width:84%;padding:8px 12px;border-radius:14px;font-size:13px;line-height:1.45;animation:bubIn .4s cubic-bezier(.2,.8,.2,1) both}
+.bub.u{align-self:flex-end;background:var(--blue);color:#04203A;border-bottom-right-radius:4px}
+.bub.a{align-self:flex-start;background:rgba(255,255,255,.1);border-bottom-left-radius:4px}
+.bub[dir=rtl]{font-family:'Tajawal',var(--f);font-size:14px}
+.bub .src{display:flex;align-items:center;gap:6px;margin-top:6px;padding-top:6px;border-top:1px solid var(--line);font-weight:600;font-size:11px;color:var(--sky)}
+.bub .src svg{width:12px;height:12px;flex:none}
+.bub .src.ap{color:var(--orange)}
+.typing{flex:none;align-self:flex-start;display:inline-flex;gap:4px;padding:11px 13px;border-radius:14px;background:rgba(255,255,255,.1)}
+.typing i{width:6px;height:6px;border-radius:50%;background:var(--mist);animation:typ 1s infinite}
+.typing i:nth-child(2){animation-delay:.15s}.typing i:nth-child(3){animation-delay:.3s}
+@keyframes typ{50%{opacity:.25;transform:translateY(-2px)}}
+.ccard{flex:none;padding:10px 12px;border-radius:14px;background:linear-gradient(135deg,rgba(31,167,224,.2),rgba(233,76,151,.14));box-shadow:inset 0 0 0 1px rgba(127,208,240,.4);animation:bubIn .45s cubic-bezier(.2,.8,.2,1) both}
+.ccard b{display:block;font-weight:700;font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--sky)}
+.ccard p{margin-top:3px;font-size:12.5px;line-height:1.4}
+.ccard span{display:inline-block;margin:6px 5px 0 0;padding:3px 8px;border-radius:999px;background:rgba(255,255,255,.1);font-weight:600;font-size:10.5px}
+@keyframes bubIn{from{opacity:0;transform:translateY(10px) scale(.97)}}
+/* document example */
+.docm{display:flex;width:100%;height:100%;padding:12px;gap:12px;align-items:stretch}
+.paper{position:relative;flex:0 0 40%;align-self:center;aspect-ratio:1/1.4;max-height:100%;border-radius:10px;background:#F3F0E8;padding:14px 12px;overflow:hidden;color:#1B2A44;box-shadow:0 14px 34px rgba(0,0,0,.35)}
+.paper h5{font-family:'Tajawal',var(--f);font-weight:700;font-size:12.5px;line-height:1.3;text-align:center}
+.paper p{margin-top:2px;font-family:'Tajawal',var(--f);font-size:10px;text-align:center;color:#5B6880}
+.paper i{display:block;height:5px;margin-top:8px;border-radius:3px;background:#CDD3DD;margin-left:auto}
+.paper i.hl{background:rgba(31,167,224,.5)}
+.paper .stamp{position:absolute;left:12px;bottom:12px;width:38px;height:38px;border-radius:50%;border:2px solid rgba(31,90,170,.45)}
+.paper .stamp::after{content:"";position:absolute;inset:5px;border-radius:50%;border:1px dashed rgba(31,90,170,.4)}
+.beam{position:absolute;left:0;right:0;top:-40px;height:40px;background:linear-gradient(180deg,rgba(31,167,224,0),rgba(31,167,224,.35),rgba(31,167,224,0));animation:scan 2.6s ease-in-out infinite alternate}
+@keyframes scan{to{top:100%}}
+.fields{flex:1;min-width:0;display:flex;flex-direction:column;justify-content:center;gap:6px;overflow:hidden}
+@media (max-width:600px){.fields{gap:4px;justify-content:flex-start}.fields .fh{display:none}.fld{padding:5px 8px}.fld small{font-size:8px}.fld span{font-size:11.5px}.paper{padding:10px 9px}.paper h5{font-size:11px}}
+.fields .fh{font-weight:700;font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--sky);margin-bottom:2px}
+.fld{padding:7px 10px;border-radius:10px;background:rgba(255,255,255,.07);animation:bubIn .4s cubic-bezier(.2,.8,.2,1) both}
+.fld small{display:block;font-weight:700;font-size:9px;letter-spacing:.14em;text-transform:uppercase;color:var(--mist-2)}
+.fld span{display:block;margin-top:1px;font-weight:600;font-size:12.5px;line-height:1.3}
+.fld.warn{box-shadow:inset 3px 0 0 var(--orange)}.fld.warn span{color:#FFC27F}
+.fld.ok{box-shadow:inset 3px 0 0 var(--blue)}.fld.ok span{color:var(--sky)}
+/* building blocks */
+.kit{margin-top:56px}
+.kith{font-weight:700;font-size:clamp(20px,5vw,26px);letter-spacing:-.02em}
+.kgrid{margin-top:18px;display:grid;grid-template-columns:1fr;gap:10px}
+@media (min-width:700px){.kgrid{grid-template-columns:repeat(3,1fr);gap:12px}}
+@media (min-width:1000px){.kgrid{grid-template-columns:repeat(5,1fr)}}
+.kb{display:grid;grid-template-columns:40px 1fr;column-gap:14px;align-items:start;padding:16px;border-radius:18px;background:rgba(255,255,255,.04);box-shadow:inset 0 0 0 1px var(--line);text-decoration:none;color:var(--ink);transition:transform .3s,background .3s}
+@media (min-width:700px){.kb{grid-template-columns:1fr;align-content:start;padding:20px 18px}}
+a.kb:hover{transform:translateY(-3px);background:rgba(255,255,255,.07)}
+.kb i{grid-row:span 2;width:40px;height:40px;border-radius:12px;display:grid;place-items:center;background:color-mix(in srgb,var(--c) 18%,transparent);color:var(--c)}
+.kb i svg{width:21px;height:21px}
+.kb b{font-weight:700;font-size:16px;letter-spacing:-.01em}
+@media (min-width:700px){.kb i{grid-row:auto}.kb b{margin-top:14px}}
+.kb span{margin-top:3px;font-size:13.5px;line-height:1.45;color:var(--mist)}
+.ask{margin-top:14px;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:20px 22px;border-radius:20px;text-decoration:none;color:var(--ink);background:linear-gradient(100deg,rgba(242,145,35,.16),rgba(233,76,151,.14) 55%,rgba(31,167,224,.14));box-shadow:inset 0 0 0 1px rgba(242,145,35,.35);transition:transform .3s,box-shadow .3s}
+.ask:hover{transform:translateY(-3px);box-shadow:inset 0 0 0 1px rgba(242,145,35,.6),0 18px 40px rgba(233,76,151,.15)}
+.ask b{display:block;font-weight:700;font-size:18px;letter-spacing:-.02em}
+.ask span{display:block;margin-top:3px;font-size:14px;color:var(--mist)}
+.ask i{flex:none;width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:var(--orange);color:#081A35}
+.ask i svg{width:18px;height:18px}
+
+/* private AI brain */
+.brain{position:relative;margin-top:44px;display:grid;grid-template-columns:1fr;justify-items:center;gap:6px;padding:40px 18px 24px;border-radius:26px;border:1.5px dashed rgba(127,208,240,.38);background:radial-gradient(45% 55% at 50% 50%,rgba(31,167,224,.14),transparent 75%)}
+.bnet{position:absolute;left:18px;top:-13px;display:inline-flex;align-items:center;gap:8px;padding:5px 12px;border-radius:999px;background:#09203C;box-shadow:inset 0 0 0 1px rgba(127,208,240,.38);font-weight:700;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--sky)}
+.bnet svg{width:12px;height:12px}
+.bcol{display:flex;flex-wrap:wrap;justify-content:center;gap:7px;width:100%}
+.bh{width:100%;text-align:center;font-weight:700;font-size:10.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--mist-2);margin-bottom:3px}
+.bcol span{position:relative;padding:8px 12px;border-radius:12px;background:rgba(255,255,255,.06);box-shadow:inset 0 0 0 1px var(--line);font-weight:600;font-size:12.5px}
+.bout span{background:rgba(31,167,224,.13);box-shadow:inset 0 0 0 1px rgba(127,208,240,.32)}
+.bcore{position:relative;display:flex;flex-direction:column;align-items:center;text-align:center;padding:30px 0}
+.bcore::before,.bcore::after{content:"";position:absolute;left:50%;width:2px;height:26px;margin-left:-1px;background:linear-gradient(180deg,transparent 35%,#CFF0FF 50%,transparent 65%) 0 0/100% 300% no-repeat,rgba(127,208,240,.3);animation:flowY 1.6s linear infinite}
+.bcore::before{top:0}.bcore::after{bottom:0;animation-delay:-.8s}
+@keyframes flowY{from{background-position:0 100%}to{background-position:0 0}}
+@keyframes flowX{from{background-position:100% 0}to{background-position:0 0}}
+.borb{position:relative;width:112px;height:112px}
+.borb i{position:absolute;border-radius:50%}
+.borb .r1{inset:0;border:1px dashed rgba(127,208,240,.5);animation:spin 30s linear infinite}
+.borb .r2{inset:14%;border:1px dotted rgba(233,76,151,.55);animation:spin 20s linear infinite reverse}
+.borb b{position:absolute;inset:27%;border-radius:50%;background:radial-gradient(circle at 36% 32%,#fff 0%,#BFEAFF 10%,#1FA7E0 40%,rgba(233,76,151,.85) 74%,rgba(233,76,151,0) 76%);box-shadow:0 0 60px 14px rgba(31,167,224,.35);animation:breathe 4.5s ease-in-out infinite}
+.bcore strong{margin-top:10px;font-weight:800;font-size:20px;letter-spacing:-.02em}
+.bcore em{margin-top:2px;font-style:normal;font-weight:600;font-size:12.5px;color:var(--sky)}
+@media (min-width:900px){
+  .brain{grid-template-columns:1fr auto 1fr;align-items:center;gap:0;padding:50px 34px 34px}
+  .bcol{flex-direction:column;flex-wrap:nowrap;align-items:stretch;gap:10px}
+  .bin{padding-right:56px}.bout{padding-left:56px}
+  .bh{text-align:left}
+  .bcol span{font-size:13px;padding:10px 13px;white-space:nowrap}
+  .bin span::after,.bout span::before{content:"";position:absolute;top:50%;width:56px;height:2px;margin-top:-1px;background:linear-gradient(90deg,transparent 35%,#CFF0FF 50%,transparent 65%) 0 0/300% 100% no-repeat,rgba(127,208,240,.3);animation:flowX 2.2s linear infinite;animation-delay:calc(var(--i)*-.44s)}
+  .bin span::after{left:100%}.bout span::before{right:100%}
+  .bcore{align-self:stretch;justify-content:center;padding:0 40px}
+  .bcore::before,.bcore::after{top:48px;bottom:19px;height:auto;margin:0;background:rgba(127,208,240,.3);animation:none}
+  .bcore::before{left:0}.bcore::after{left:auto;right:0}
+  .borb::before,.borb::after{content:"";position:absolute;top:50%;width:40px;height:2px;margin-top:-1px;background:linear-gradient(90deg,transparent 35%,#CFF0FF 50%,transparent 65%) 0 0/300% 100% no-repeat,rgba(127,208,240,.3);animation:flowX 1.4s linear infinite}
+  .borb::before{right:100%}.borb::after{left:100%}
+  .borb{width:150px;height:150px}
+  .bcore strong{font-size:23px}
+}
+.brain+.pcard{margin-top:22px}
+@media (prefers-reduced-motion:reduce){.borb *,.bcore::before,.bcore::after,.bcol span::before,.bcol span::after,.borb::before,.borb::after,.beam,.inds button::after{animation:none!important}}
+
 /* reveal on scroll */
 .rv{opacity:0;transform:translateY(24px);transition:opacity .8s cubic-bezier(.2,.8,.2,1),transform .8s cubic-bezier(.2,.8,.2,1);transition-delay:var(--d,0s)}
 .rv.in{opacity:1;transform:none}
@@ -269,73 +416,65 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
     <p class="crumb rv"><i><b style="background:var(--blue)"></b><b style="background:var(--pink)"></b><b style="background:var(--orange)"></b></i>A division of MCG</p>
     <h1 class="rv" style="--d:.08s"><img class="lg" src="assets/logo_white.webp" alt="MCG"> <em>AI</em></h1>
     <p class="sub rv" style="--d:.16s">Enterprise AI Transformation</p>
-    <p class="lede rv" style="--d:.24s">We help organisations put AI to work, in the cloud, hybrid or fully private, from the first strategy session to AI running safely inside the business every day.</p>
-    <div class="ctas rv" style="--d:.32s">
-      <a class="btn pri" href="#focus">What we focus on <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg></a>
-      <a class="btn sec" href="#neuecode">Our collaboration with NeueCode</a>
+    <p class="promise rv" style="--d:.22s">Tell us the problem.<br><em>We'll solve it with AI.</em></p>
+    <p class="lede rv" style="--d:.28s">Smart cameras that understand what they see. A private AI brain that knows your company. Assistants and automation that take routine work off your teams. Whatever your business, we build the AI that fixes what slows it down.</p>
+    <div class="ctas rv" style="--d:.34s">
+      <a class="btn pri" href="#solutions">See what we can build <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg></a>
+      <a class="btn sec" href="#neuecode">Your private AI brain</a>
       <a class="btn sec" href="assessment/">Take the AI Readiness Assessment</a>
     </div>
   </div>
   <div class="nexus" id="nexus" hidden><div class="wrap"><p><i></i>Meet us at NEXUS · The Arena Kuwait · 26–28 Nov</p></div></div>
 </div>
 
-<section id="group">
+<section id="solutions">
   <div class="wrap">
-    <p class="k rv">Where we sit</p>
-    <h2 class="rv">One group. Two divisions.</h2>
-    <p class="intro-p rv">MCG has been building brands in Kuwait since 2004. MCG AI is our division for companies that want AI working across the whole business, not just in their marketing.</p>
-    <div class="org rv" style="--d:.1s">
-      <div class="par"><img src="assets/logo_color.webp" alt="MCG"><span>Parent brand</span></div>
-      <div class="br" aria-hidden="true"></div>
-      <div class="two">
-        <a class="div ag" href="./?nointro"><b><img class="lg" src="assets/logo_white.webp" alt="MCG"> Agency</b><span>Marketing &amp; Communications</span><em>See credentials →</em></a>
-        <div class="div on"><b><img class="lg" src="assets/logo_white.webp" alt="MCG"> AI</b><span>Enterprise AI Transformation</span><em>You are here</em></div>
+    <p class="k rv">What we can build</p>
+    <h2 class="rv">Any business problem. Solved with AI.</h2>
+    <p class="intro-p rv">A few examples of what we can build for you. Pick an industry to see the problem, what the AI does and what you get.</p>
+    <div class="inds auto rv" id="inds" role="tablist" aria-label="Industries" style="--d:.06s"></div>
+    <div class="sol rv" id="sol" style="--d:.1s">
+      <div class="svis" id="svis"><canvas id="scv" aria-hidden="true"></canvas><div class="shtml" id="shtml"></div></div>
+      <div class="stxt" id="stxt" aria-live="polite"></div>
+    </div>
+    <div class="kit rv">
+      <p class="kith">Five building blocks, combined around your problem.</p>
+      <div class="kgrid">
+        <div class="kb" style="--c:var(--blue)"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg></i><b>Computer vision</b><span>Cameras that understand what they see: people, products, queues and safety gear.</span></div>
+        <a class="kb" href="#neuecode" style="--c:var(--sky)"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/><path d="M10 10h4v4h-4z"/></svg></i><b>A private AI brain</b><span>One AI that knows your company and runs on your own servers. With NeueCode.</span></a>
+        <div class="kb" style="--c:var(--pink)"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/><path d="M8.5 12h.01M12 12h.01M15.5 12h.01"/></svg></i><b>AI assistants</b><span>For customers and staff, in Arabic and English, on your website, WhatsApp and internal tools.</span></div>
+        <div class="kb" style="--c:var(--orange)"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg></i><b>Automation &amp; AI agents</b><span>Routine work done across email, CRM and ERP, with a person approving what matters.</span></div>
+        <div class="kb" style="--c:var(--sky)"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18"/><path d="m7 15 4-4 3 3 6-7"/></svg></i><b>Prediction &amp; analytics</b><span>Patterns spotted early: demand, waiting times, equipment issues, customers about to leave.</span></div>
       </div>
     </div>
+    <a class="ask rv" href="#talk"><div><b>Don't see your industry?</b><span>Every solution starts with a problem. Tell us yours, and we'll show you how AI can solve it.</span></div><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></i></a>
   </div>
 </section>
 
-<section id="focus">
+<section class="partner" id="neuecode">
   <div class="wrap">
-    <p class="k rv">What we focus on</p>
-    <h2 class="rv">Four ways we help you put AI to work.</h2>
-    <div class="vgrid">
-      <article class="v rv" style="--c:var(--blue)">
-        <span class="n">01</span>
-        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2V16h5v-.1c0-.8.4-1.5 1-2A6 6 0 0 0 12 3z"/></svg></span>
-        <h3>AI Consulting</h3>
-        <p class="t">Find where AI really pays off.</p>
-        <p>We look at how your business works, pick the use cases worth doing first, and build a clear roadmap your leadership can sign off.</p>
-        <ul><li>AI readiness review</li><li>Use-case roadmap</li><li>Business case and governance</li></ul>
-        <details class="more"><summary>What's included <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><ul class="inc"><li>AI readiness assessment for the whole company</li><li>Use-case discovery sessions with each department</li><li>A roadmap and business case leadership can sign off</li><li>AI policy: data, privacy, approvals and who can use what</li><li>Choosing the right setup: cloud, hybrid or fully private</li><li>A change plan so people actually adopt it</li></ul></details>
-      </article>
-      <article class="v rv" style="--c:var(--sky);--d:.08s">
-        <span class="n">02</span>
-        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="6" rx="2"/><rect x="3" y="14" width="18" height="6" rx="2"/><path d="M7 7h.01M7 17h.01"/></svg></span>
-        <h3>AI as a Service</h3>
-        <p class="t">AI that runs inside your business.</p>
-        <p>We set up and run AI agents and tools for your teams, including private AI that stays on your own servers, with NeueCode.</p>
-        <ul><li>AI agents for your teams</li><li>Private, on-premise AI</li><li>Setup, hosting and support</li></ul>
-        <details class="more"><summary>What's included <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><ul class="inc"><li>Custom AI assistants for each department</li><li>A knowledge assistant over your own documents, in Arabic and English</li><li>Automations that connect AI to your email, CRM and ERP</li><li>Private AI agents on your own servers, with NeueCode</li><li>Setup, hosting, monitoring and support</li><li>Regular updates as new and better models come out</li></ul></details>
-      </article>
-      <article class="v rv" style="--c:var(--pink)">
-        <span class="n">03</span>
-        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6M16 4.5a3.2 3.2 0 0 1 0 6.4M18 14.5c1.8.8 3 2.6 3 5.5"/></svg></span>
-        <h3>AI Enablement</h3>
-        <p class="t">Teams that actually use it.</p>
-        <p>Hands-on workshops and training that turn AI from a buzzword into a daily habit, for leaders and for every team.</p>
-        <ul><li>Leadership sessions</li><li>Team workshops</li><li>Playbooks and prompt libraries</li></ul>
-        <details class="more"><summary>What's included <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><ul class="inc"><li>Leadership briefings on what AI means for your business</li><li>Hands-on workshops for marketing, social media and content teams</li><li>Programs built around each department's real work</li><li>Half-day, one-day, two-day or weekly formats</li><li>Prompt libraries and playbooks your teams keep</li><li>AI champions inside your teams, and certificates for every participant</li></ul></details>
-      </article>
-      <article class="v rv" style="--c:var(--orange);--d:.08s">
-        <span class="n">04</span>
-        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6M10 3v6L4.5 18.5A1.7 1.7 0 0 0 6 21h12a1.7 1.7 0 0 0 1.5-2.5L14 9V3"/><path d="M7.5 15h9"/></svg></span>
-        <h3>AI Innovation Lab</h3>
-        <p class="t">New ideas, built fast.</p>
-        <p>We prototype new AI products, experiences and content, and test them quickly with real people before you scale them.</p>
-        <ul><li>Prototypes and pilots</li><li>AI experiences for events</li><li>AI content and films</li></ul>
-        <details class="more"><summary>What's included <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><ul class="inc"><li>Quick prototypes and pilots of new AI ideas</li><li>AI experiences for events, exhibitions and booths</li><li>Hybrid production: we shoot what must be real, AI builds the rest</li><li>AI films, visuals and digital characters</li><li>Internal tools built around how your team works</li><li>Testing with real people before you scale anything</li></ul></details>
-      </article>
+    <p class="k rv">Our flagship solution</p>
+    <h2 class="rv">Your company's own private AI brain.</h2>
+    <p class="intro-p rv">One AI that knows your documents, policies and systems. It runs on your own servers, works in Arabic and English, and can run fully offline. Built with our technology partner, NeueCode.</p>
+    <div class="brain rv" style="--d:.1s">
+      <p class="bnet"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="4" y="10" width="16" height="10" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg>Inside your network</p>
+      <div class="bcol bin"><p class="bh">What it knows</p><span style="--i:0">Policies &amp; procedures</span><span style="--i:1">Contracts &amp; documents</span><span style="--i:2">Email &amp; archives</span><span style="--i:3">ERP, CRM &amp; finance data</span><span style="--i:4">Manuals &amp; SOPs</span></div>
+      <div class="bcore"><div class="borb" aria-hidden="true"><i class="r1"></i><i class="r2"></i><b></b></div><strong>Your AI brain</strong><em>On your own servers · can run offline</em></div>
+      <div class="bcol bout"><p class="bh">What it does</p><span style="--i:0">Answers questions, with sources</span><span style="--i:1">Drafts documents and emails</span><span style="--i:2">Researches and summarises</span><span style="--i:3">Runs routine work, with approval</span><span style="--i:4">Records every step for audit</span></div>
+    </div>
+    <div class="pcard rv" style="--d:.1s">
+      <div class="pl">
+        <div class="lock"><img src="assets/logo_white.webp" alt="MCG"><span class="x">×</span><span class="nc">NeueCode</span></div>
+        <h3>Private AI agents for serious organisations.</h3>
+        <p>NeueCode builds enterprise AI agents that draft documents, answer questions over company data, research and run routine work. MCG AI brings NeueCode to organisations in Kuwait and the region, and helps their teams put it to work.</p>
+        <a class="ext" href="https://neuecode.com" target="_blank" rel="noopener">Visit neuecode.com <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
+      </div>
+      <div class="pr">
+        <div class="pt"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="10" width="16" height="10" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg></i><div><b>Your data stays with you</b><span>It runs on your own servers or private cloud, and can run fully offline.</span></div></div>
+        <div class="pt"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></i><div><b>People stay in control</b><span>A person approves every action that changes something, and every step is recorded.</span></div></div>
+        <div class="pt"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18M5 21V10l7-5 7 5v11M9 21v-6h6v6"/></svg></i><div><b>Built for regulated sectors</b><span>Banking, government, energy, healthcare and telecom. In Arabic and English.</span></div></div>
+        <p class="how"><b>How it works with us:</b> we find the right use cases, set NeueCode up for your teams, train them, and stay with you as it grows.</p>
+      </div>
     </div>
   </div>
 </section>
@@ -423,27 +562,6 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
   </div>
 </section>
 
-<section class="partner" id="neuecode">
-  <div class="wrap">
-    <p class="k rv">In collaboration with</p>
-    <h2 class="rv"><img class="lg" src="assets/logo_white.webp" alt="MCG"> AI × NeueCode</h2>
-    <div class="pcard rv" style="--d:.1s">
-      <div class="pl">
-        <div class="lock"><img src="assets/logo_white.webp" alt="MCG"><span class="x">×</span><span class="nc">NeueCode</span></div>
-        <h3>Private AI agents for serious organisations.</h3>
-        <p>NeueCode builds enterprise AI agents that draft documents, answer questions over company data, research and run routine work. MCG AI brings NeueCode to organisations in Kuwait and the region, and helps their teams put it to work.</p>
-        <a class="ext" href="https://neuecode.com" target="_blank" rel="noopener">Visit neuecode.com <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
-      </div>
-      <div class="pr">
-        <div class="pt"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="10" width="16" height="10" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg></i><div><b>Your data stays with you</b><span>It runs on your own servers or private cloud, and can run fully offline.</span></div></div>
-        <div class="pt"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></i><div><b>People stay in control</b><span>A person approves every action that changes something, and every step is recorded.</span></div></div>
-        <div class="pt"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18M5 21V10l7-5 7 5v11M9 21v-6h6v6"/></svg></i><div><b>Built for regulated sectors</b><span>Banking, government, energy, healthcare and telecom. In Arabic and English.</span></div></div>
-        <p class="how"><b>How it works with us:</b> we find the right use cases, set NeueCode up for your teams, train them, and stay with you as it grows.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
 <section id="how">
   <div class="wrap">
     <p class="k rv">How we work</p>
@@ -455,6 +573,67 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
       <li class="rv" style="--d:.18s"><i>4</i><b>Train</b><span>Your teams learn to use them well, with playbooks built around their own work.</span></li>
       <li class="rv" style="--d:.24s"><i>5</i><b>Run and improve</b><span>We support, measure and add new use cases as you grow.</span></li>
     </ol>
+  </div>
+</section>
+
+<section id="focus">
+  <div class="wrap">
+    <p class="k rv">Ways to work with us</p>
+    <h2 class="rv">Four ways we help you put AI to work.</h2>
+    <div class="vgrid">
+      <article class="v rv" style="--c:var(--blue)">
+        <span class="n">01</span>
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2V16h5v-.1c0-.8.4-1.5 1-2A6 6 0 0 0 12 3z"/></svg></span>
+        <h3>AI Consulting</h3>
+        <p class="t">Find where AI really pays off.</p>
+        <p>We look at how your business works, pick the use cases worth doing first, and build a clear roadmap your leadership can sign off.</p>
+        <ul><li>AI readiness review</li><li>Use-case roadmap</li><li>Business case and governance</li></ul>
+        <details class="more"><summary>What's included <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><ul class="inc"><li>AI readiness assessment for the whole company</li><li>Use-case discovery sessions with each department</li><li>A roadmap and business case leadership can sign off</li><li>AI policy: data, privacy, approvals and who can use what</li><li>Choosing the right setup: cloud, hybrid or fully private</li><li>A change plan so people actually adopt it</li></ul></details>
+      </article>
+      <article class="v rv" style="--c:var(--sky);--d:.08s">
+        <span class="n">02</span>
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="6" rx="2"/><rect x="3" y="14" width="18" height="6" rx="2"/><path d="M7 7h.01M7 17h.01"/></svg></span>
+        <h3>AI as a Service</h3>
+        <p class="t">AI that runs inside your business.</p>
+        <p>We set up and run AI agents and tools for your teams, including private AI that stays on your own servers, with NeueCode.</p>
+        <ul><li>AI agents for your teams</li><li>Private, on-premise AI</li><li>Setup, hosting and support</li></ul>
+        <details class="more"><summary>What's included <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><ul class="inc"><li>Custom AI assistants for each department</li><li>A knowledge assistant over your own documents, in Arabic and English</li><li>Automations that connect AI to your email, CRM and ERP</li><li>Private AI agents on your own servers, with NeueCode</li><li>Setup, hosting, monitoring and support</li><li>Regular updates as new and better models come out</li></ul></details>
+      </article>
+      <article class="v rv" style="--c:var(--pink)">
+        <span class="n">03</span>
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6M16 4.5a3.2 3.2 0 0 1 0 6.4M18 14.5c1.8.8 3 2.6 3 5.5"/></svg></span>
+        <h3>AI Enablement</h3>
+        <p class="t">Teams that actually use it.</p>
+        <p>Hands-on workshops and training that turn AI from a buzzword into a daily habit, for leaders and for every team.</p>
+        <ul><li>Leadership sessions</li><li>Team workshops</li><li>Playbooks and prompt libraries</li></ul>
+        <details class="more"><summary>What's included <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><ul class="inc"><li>Leadership briefings on what AI means for your business</li><li>Hands-on workshops for marketing, social media and content teams</li><li>Programs built around each department's real work</li><li>Half-day, one-day, two-day or weekly formats</li><li>Prompt libraries and playbooks your teams keep</li><li>AI champions inside your teams, and certificates for every participant</li></ul></details>
+      </article>
+      <article class="v rv" style="--c:var(--orange);--d:.08s">
+        <span class="n">04</span>
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6M10 3v6L4.5 18.5A1.7 1.7 0 0 0 6 21h12a1.7 1.7 0 0 0 1.5-2.5L14 9V3"/><path d="M7.5 15h9"/></svg></span>
+        <h3>AI Innovation Lab</h3>
+        <p class="t">New ideas, built fast.</p>
+        <p>We prototype new AI products, experiences and content, and test them quickly with real people before you scale them.</p>
+        <ul><li>Prototypes and pilots</li><li>AI experiences for events</li><li>AI content and films</li></ul>
+        <details class="more"><summary>What's included <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><ul class="inc"><li>Quick prototypes and pilots of new AI ideas</li><li>AI experiences for events, exhibitions and booths</li><li>Hybrid production: we shoot what must be real, AI builds the rest</li><li>AI films, visuals and digital characters</li><li>Internal tools built around how your team works</li><li>Testing with real people before you scale anything</li></ul></details>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="group">
+  <div class="wrap">
+    <p class="k rv">Where we sit</p>
+    <h2 class="rv">One group. Two divisions.</h2>
+    <p class="intro-p rv">MCG has been building brands in Kuwait since 2004. MCG AI is our division for companies that want AI working across the whole business, not just in their marketing.</p>
+    <div class="org rv" style="--d:.1s">
+      <div class="par"><img src="assets/logo_color.webp" alt="MCG"><span>Parent brand</span></div>
+      <div class="br" aria-hidden="true"></div>
+      <div class="two">
+        <a class="div ag" href="./?nointro"><b><img class="lg" src="assets/logo_white.webp" alt="MCG"> Agency</b><span>Marketing &amp; Communications</span><em>See credentials →</em></a>
+        <div class="div on"><b><img class="lg" src="assets/logo_white.webp" alt="MCG"> AI</b><span>Enterprise AI Transformation</span><em>You are here</em></div>
+      </div>
+    </div>
   </div>
 </section>
 
@@ -552,6 +731,286 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
     /* a pulse travels along one link at a time */
   }
   requestAnimationFrame(f);
+
+  /* ---------- what we can build: industry examples ---------- */
+  var LOCK='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="4" y="10" width="16" height="10" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg>';
+  var DOCI='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M14 3H6v18h12V7z"/><path d="M14 3v4h4M9 13h6M9 17h4"/></svg>';
+  var CHKI='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>';
+  var IND=[
+    {s:'Restaurants',n:'Restaurants & cafés',c:'var(--orange)',v:'rest',d:10000,
+     h:'See your service, table by table.',
+     p:'Managers can’t watch every table at once, so slow service only shows up later, in the reviews.',
+     a:'Your cameras learn to read the floor: when guests sit down, how long they wait, when a waiter arrives and when the food lands.',
+     g:['An alert the moment a table waits too long','Waiting times by shift, branch and waiter','Busy-hour patterns to plan your staff'],
+     b:['Computer vision','Live alerts','Dashboards']},
+    {s:'Retail & fashion',n:'Retail & fashion',c:'var(--pink)',v:'heat',d:10000,
+     h:'Know where shoppers go, and where they don’t.',
+     p:'Sales show what sold. They don’t show where people stopped, what they looked at, or which corners they walked past.',
+     a:'Cameras turn foot traffic into a live heat map of your store: hot spots, quiet corners, queues and fitting-room traffic, by hour and by branch.',
+     g:['Heat maps for every branch, every hour','Better layouts, displays and windows','Staff placed where the shoppers are'],
+     b:['Computer vision','Heat maps','Analytics']},
+    {s:'Gyms',n:'Gyms & fitness',c:'var(--sky)',v:'gym',d:10000,
+     h:'Know which machines earn their space.',
+     p:'Some machines always have a queue while others gather dust, and buying new equipment is guesswork.',
+     a:'Cameras log how often each machine is used, for how long and at what time of day. Nobody has to fill in a form.',
+     g:['Usage for every machine, hour by hour','Clear data on what to buy, move or retire','Peak times to plan classes and staff'],
+     b:['Computer vision','Usage analytics']},
+    {s:'Oil & gas',n:'Oil & gas',c:'var(--orange)',v:'oil',d:10000,
+     h:'Safer sites, fewer surprises.',
+     p:'Large sites, many contractors and strict safety rules, with only so many supervisors to watch it all.',
+     a:'Cameras check safety gear and restricted zones around the clock. Sensor data flags equipment that needs attention early. A private assistant answers from your manuals.',
+     g:['Instant alerts for missing gear or zone breaches','Early warnings before equipment fails','Procedures answered in seconds, even offline'],
+     b:['Computer vision','Prediction','Private AI brain']},
+    {s:'Telecom',n:'Telecom',c:'var(--pink)',v:'chat',d:13000,
+     h:'Answer every customer, in Arabic and English.',
+     p:'The same questions arrive all day, on WhatsApp, on calls and in branches, and customers don’t want to wait.',
+     a:'An AI assistant answers customers in their own language, checks their account, fixes simple requests and hands complex cases to a person with a ready summary.',
+     g:['Customers helped any time, on any channel','Every chat and call summarised for your team','Early signals of customers about to leave'],
+     b:['AI assistants','Automation','Prediction'],
+     chat:{t:'Customer assistant',sub:'WhatsApp · Arabic & English',m:[
+       {r:'u',ar:1,x:'السلام عليكم، النت عندي بطيء من أمس'},
+       {r:'a',ar:1,x:'وعليكم السلام! شيكت على حسابك، باقتك وصلت حد الاستخدام. تبي أضيف لك بيانات إضافية؟'},
+       {r:'u',ar:1,x:'إي، ضيف لي'},
+       {r:'a',ar:1,x:'تم! انضافت البيانات لحسابك. تبي شي ثاني؟'},
+       {r:'c',t:'Summary for your team',x:'Slow internet. Data limit reached. Extra data added in chat. No agent needed.',tags:['Chat in Arabic','Summary in English','Logged in CRM']}]}},
+    {s:'Banking',n:'Banking & finance',c:'var(--sky)',v:'chat',d:13000,
+     h:'A private AI brain that knows your policies.',
+     p:'Staff lose hours searching policies, circulars and procedures, and the answers have to be exact.',
+     a:'A private AI brain on your own servers answers staff from your documents, shows the source for every answer and drafts routine paperwork for a person to approve.',
+     g:['Answers that point to the exact source','Faster document checks and onboarding','Every question and action logged for audit'],
+     b:['Private AI brain','Automation','With NeueCode'],
+     chat:{t:'Policy assistant',sub:'Private · on your own servers',lock:1,m:[
+       {r:'u',x:'What do we need to open a corporate account?'},
+       {r:'a',x:'Five documents: the commercial licence, articles of association, list of authorised signatories, their civil IDs and a board resolution.',src:'Account Opening Procedure · section 2.3'},
+       {r:'u',x:'Draft the checklist email to the client.'},
+       {r:'a',x:'Done. The draft is ready for your review.',ap:'Waiting for your approval'},
+       {r:'c',t:'Logged for audit',x:'Question, sources, draft and approval, recorded step by step.',tags:['On-premise','Human approval','Audit trail']}]}},
+    {s:'Government',n:'Government',c:'var(--blue)',v:'doc',d:11000,
+     h:'Paperwork read, sorted and routed.',
+     p:'Thousands of Arabic letters, forms and requests are still read and sorted by hand.',
+     a:'AI reads Arabic and English documents, pulls out the key details, spots what’s missing, routes each request to the right department and drafts the reply, all on your own servers.',
+     g:['Requests sorted and routed automatically','A citizen assistant in Arabic and English','Fully on-premise: nothing leaves the network'],
+     b:['Document AI','Private AI brain','AI assistants'],
+     doc:{h:'طلب تجديد ترخيص تجاري',sub:'إلى إدارة التراخيص التجارية',f:[
+       ['Document','Licence renewal request'],
+       ['Applicant','Trading company'],
+       ['Missing','Copy of lease contract','warn'],
+       ['Route to','Licensing department','ok'],
+       ['Reply','Draft ready for review']]}},
+    {s:'Healthcare',n:'Healthcare',c:'var(--pink)',v:'health',d:10000,
+     h:'Shorter waits, smoother clinics.',
+     p:'Crowded waiting rooms, missed appointments and doctors buried in paperwork.',
+     a:'AI forecasts busy hours from bookings and check-ins, warns before waiting times climb, reminds patients on WhatsApp and summarises patient files for doctors.',
+     g:['A warning before waits get too long','Fewer no-shows with smart reminders','Patient history summarised before each visit'],
+     b:['Prediction','AI assistants','Private AI brain']}
+  ];
+
+  var SI=document.getElementById('inds'),SV=document.getElementById('svis'),SC=document.getElementById('scv'),sx=SC.getContext('2d'),SH=document.getElementById('shtml'),ST=document.getElementById('stxt');
+  var LW=400,LH=290,cw=0,ch=0,cdp=1,sc=1,ox=0,oy=0,FX0=0,FY0=0,FX1=400,FY1=290,FONT='Montserrat,Helvetica,Arial,sans-serif';
+  var CB='#1FA7E0',CS='#7FD0F0',CP='#E94C97',CO='#F29123',BG='#06132A';
+  function sSize(){var r=SV.getBoundingClientRect();cw=r.width;ch=r.height;cdp=Math.min(2,window.devicePixelRatio||1);SC.width=Math.max(1,Math.round(cw*cdp));SC.height=Math.max(1,Math.round(ch*cdp));sc=Math.min(cw/LW,ch/LH)||1;ox=(cw-LW*sc)/2;oy=(ch-LH*sc)/2;FX0=-ox/sc;FY0=-oy/sc;FX1=(cw-ox)/sc;FY1=(ch-oy)/sc}
+  function rgba(h,a){var n=parseInt(h.slice(1),16);return 'rgba('+(n>>16)+','+(n>>8&255)+','+(n&255)+','+a+')'}
+  function F(w,n,m){var s=Math.max(n,(m||0)/sc);sx.font=w+' '+s.toFixed(2)+'px '+FONT;return s}
+  function rr(x,y,w,h,r){sx.beginPath();sx.moveTo(x+r,y);sx.arcTo(x+w,y,x+w,y+h,r);sx.arcTo(x+w,y+h,x,y+h,r);sx.arcTo(x,y+h,x,y,r);sx.arcTo(x,y,x+w,y,r);sx.closePath()}
+  function dot(x,y,r,c){sx.fillStyle=c;sx.beginPath();sx.arc(x,y,r,0,6.2832);sx.fill()}
+  function mmss(s){var m=Math.floor(s/60),x=Math.floor(s%60);return m+':'+(x<10?'0':'')+x}
+  function brk(x,y,w,h,c,fa){sx.lineWidth=1;sx.strokeStyle=rgba(c,.3);sx.strokeRect(x,y,w,h);if(fa>0){sx.fillStyle=rgba(c,fa);sx.fillRect(x,y,w,h)}var l=Math.min(9,w/3,h/3);sx.lineWidth=2;sx.strokeStyle=c;sx.beginPath();sx.moveTo(x,y+l);sx.lineTo(x,y);sx.lineTo(x+l,y);sx.moveTo(x+w-l,y);sx.lineTo(x+w,y);sx.lineTo(x+w,y+l);sx.moveTo(x+w,y+h-l);sx.lineTo(x+w,y+h);sx.lineTo(x+w-l,y+h);sx.moveTo(x+l,y+h);sx.lineTo(x,y+h);sx.lineTo(x,y+h-l);sx.stroke()}
+  /* a label chip; sits above y, or below it when dn is set */
+  function tag(x,y,t,c,fg,dn){var fs=F(700,9.2,8.9),w=sx.measureText(t).width+fs,h=fs+6;if(x+w>LW-4)x=LW-4-w;if(x<4)x=4;var y0=dn?y:y-h;rr(x,y0,w,h,3);sx.fillStyle=c;sx.fill();sx.fillStyle=fg||BG;sx.textBaseline='middle';sx.fillText(t,x+fs/2,y0+h/2+.5);sx.textBaseline='alphabetic';return w}
+  function pill(t,acc){var fs=F(700,9,8.9),w=sx.measureText(t).width+fs*2+8,h=fs+9,y=FY1-8-h,x=FX0+8;rr(x,y,w,h,h/2);sx.fillStyle='rgba(6,19,42,.88)';sx.fill();sx.strokeStyle='rgba(246,248,251,.18)';sx.lineWidth=1;sx.stroke();dot(x+fs*.9,y+h/2,3,acc||CS);sx.fillStyle='#F6F8FB';sx.textBaseline='middle';sx.fillText(t,x+fs*.9+8,y+h/2+.5);sx.textBaseline='alphabetic'}
+  function small(t,x,y,c,al){F(700,7.4,7.6);sx.fillStyle=c||'rgba(246,248,251,.5)';sx.textAlign=al||'left';sx.textBaseline='middle';sx.fillText(t,x,y);sx.textAlign='left';sx.textBaseline='alphabetic'}
+  function person(x,y){sx.fillStyle='#8FA3BF';sx.beginPath();sx.ellipse(x,y+1,7,4.5,0,0,6.2832);sx.fill();dot(x,y,3.8,'#E8EEF7')}
+  function camUI(label,t,right){var g=sx.createLinearGradient(0,FY0,0,FY0+30);g.addColorStop(0,'rgba(6,19,42,.9)');g.addColorStop(1,'rgba(6,19,42,0)');sx.fillStyle=g;sx.fillRect(FX0,FY0,FX1-FX0,30);
+    var fs=F(700,8.4,8.2);sx.textBaseline='middle';dot(FX0+14,FY0+15,3.4,rgba(CP,.55+.45*Math.sin(t*5)));sx.fillStyle='rgba(246,248,251,.9)';sx.fillText(label,FX0+23,FY0+15.5);
+    if(right!==false){sx.textAlign='right';sx.fillStyle='rgba(127,208,240,.9)';sx.fillText(right||'LIVE',FX1-12,FY0+15.5);sx.textAlign='left'}sx.textBaseline='alphabetic'}
+  function scanFx(t){var H=FY1-FY0,y=FY0+(t*36)%(H+80)-40,g=sx.createLinearGradient(0,y-30,0,y+30);g.addColorStop(0,'rgba(127,208,240,0)');g.addColorStop(.5,'rgba(127,208,240,.05)');g.addColorStop(1,'rgba(127,208,240,0)');sx.fillStyle=g;sx.fillRect(FX0,y-30,FX1-FX0,60);
+    var v=sx.createRadialGradient(LW/2,LH/2,H*.45,LW/2,LH/2,(FX1-FX0)*.75);v.addColorStop(0,'rgba(0,0,0,0)');v.addColorStop(1,'rgba(0,0,0,.4)');sx.fillStyle=v;sx.fillRect(FX0,FY0,FX1-FX0,H)}
+
+  /* restaurant floor: tables, guests and a waiter, seen from a ceiling camera */
+  var REST={cam:1,label:'CAM 02 · DINING HALL',
+    init:function(){var S=[['served',100,2],['waiting',250,4],['empty',60,0],['waiting',40,3],['served',300,2],['waiting',150,2]];
+      this.tb=[[78,112],[200,112],[322,112],[78,214],[200,214],[322,214]].map(function(p,i){return {x:p[0],y:p[1],st:S[i][0],t:S[i][1],g:S[i][2]}});
+      this.P={x:200,y:58};this.w={x:200,y:58,tg:null,ps:0,back:false}},
+    step:function(dt){var S=dt*30,w=this.w,P=this.P;
+      this.tb.forEach(function(b){b.t+=S;if(b.st==='served'&&b.t>520){b.st='empty';b.t=0;b.g=0}else if(b.st==='empty'&&b.t>140){b.st='waiting';b.t=0;b.g=2+(Math.random()*3|0)}});
+      if(!w.tg){if(w.back)w.tg=P;else{var best=null;this.tb.forEach(function(b){if(b.st==='waiting'&&(!best||b.t>best.t))best=b});w.tg=best||P}}
+      var tx=w.tg===P?P.x:w.tg.x+42,ty=w.tg===P?P.y:w.tg.y,dx=tx-w.x,dy=ty-w.y,d=Math.sqrt(dx*dx+dy*dy);
+      if(d>1.5){var m=Math.min(d,82*dt);w.x+=dx/d*m;w.y+=dy/d*m;w.ps=0}
+      else{w.ps+=dt;if(w.tg===P){if(w.ps>.7){w.back=false;w.tg=null;w.ps=0}}else if(w.ps>1){if(w.tg.st==='waiting'){w.tg.st='served';w.tg.t=0}w.back=true;w.tg=null;w.ps=0}}},
+    draw:function(t){var w=this.w,n=0,lg=0;
+      rr(130,32,140,13,4);sx.fillStyle='rgba(127,208,240,.1)';sx.fill();sx.strokeStyle='rgba(127,208,240,.32)';sx.lineWidth=1;sx.stroke();small('KITCHEN PASS',200,38.5,'rgba(246,248,251,.6)','center');
+      this.tb.forEach(function(b){var k,a;
+        for(k=0;k<4;k++){a=.785+k*1.571;var cx=b.x+Math.cos(a)*28,cy=b.y+Math.sin(a)*28;dot(cx,cy,5.6,'rgba(246,248,251,.09)');if(k<b.g)person(cx,cy)}
+        sx.fillStyle='rgba(246,248,251,.07)';sx.strokeStyle='rgba(246,248,251,.24)';sx.lineWidth=1;sx.beginPath();sx.arc(b.x,b.y,18,0,6.2832);sx.fill();sx.stroke();
+        if(b.st==='served')for(k=0;k<b.g;k++){a=.785+k*1.571;dot(b.x+Math.cos(a)*10,b.y+Math.sin(a)*10,3.6,'rgba(255,255,255,.88)')}
+        var c,txt,al=false,fg=null;
+        if(b.st==='empty'){c='#4A5D7A';txt='FREE';fg='#E8EEF7'}else if(b.st==='served'){c=CB;txt='SERVED'}else{n++;if(b.t>lg)lg=b.t;al=b.t>=300;c=al?CO:CS;txt='WAITING '+mmss(b.t)+(al?' !':'')}
+        brk(b.x-34,b.y-34,68,68,c,al?.1+.08*Math.sin(t*6):0);tag(b.x-34,b.y-36,txt,c,fg)});
+      dot(w.x,w.y,7,CP);sx.strokeStyle='#fff';sx.lineWidth=1.5;sx.beginPath();sx.arc(w.x,w.y,7,0,6.2832);sx.stroke();
+      brk(w.x-12,w.y-12,24,24,CP);tag(w.x-12,w.y-14,'STAFF',CP,'#fff');
+      pill(n?(n+(n>1?' TABLES':' TABLE')+' WAITING · LONGEST '+mmss(lg)):'ALL TABLES SERVED',lg>=300?CO:CS)}};
+
+  /* oil and gas site: safety gear, a restricted zone and a pump that needs a check */
+  var OIL={cam:1,label:'CAM 07 · PROCESSING AREA',Z:{x:272,y:44,w:116,h:128},
+    init:function(){this.W=[
+      {p:[[104,64],[236,64],[236,92],[104,92]],s:20,o:0},
+      {p:[[150,252],[262,252],[262,222],[150,222]],s:18,o:3},
+      {p:[[236,206],[330,196],[352,128],[252,110],[226,160]],s:20,o:1},
+      {p:[[22,156],[22,238]],s:12,o:0,nh:1}];
+      var self=this;this.W.forEach(function(w){w.x=w.p[0][0];w.y=w.p[0][1];w.i=1;for(var k=0;k<w.o*10;k++)self.mv(w,.1)})},
+    mv:function(w,dt){var q=w.p[w.i],dx=q[0]-w.x,dy=q[1]-w.y,d=Math.sqrt(dx*dx+dy*dy),m=w.s*dt;if(d<=m){w.x=q[0];w.y=q[1];w.i=(w.i+1)%w.p.length}else{w.x+=dx/d*m;w.y+=dy/d*m}},
+    step:function(dt){var self=this;this.W.forEach(function(w){self.mv(w,dt)})},
+    draw:function(t){var Z=this.Z,al=0,k;
+      sx.save();rr(Z.x,Z.y,Z.w,Z.h,6);sx.clip();sx.strokeStyle=rgba(CP,.15);sx.lineWidth=5;for(k=-Z.h;k<Z.w;k+=14){sx.beginPath();sx.moveTo(Z.x+k,Z.y+Z.h);sx.lineTo(Z.x+k+Z.h,Z.y);sx.stroke()}sx.restore();
+      sx.setLineDash([5,4]);sx.strokeStyle=rgba(CP,.75);sx.lineWidth=1.5;rr(Z.x,Z.y,Z.w,Z.h,6);sx.stroke();sx.setLineDash([]);
+      small('RESTRICTED ZONE',Z.x+8,Z.y+11,'#F57BB5');
+      rr(300,92,62,38,6);sx.fillStyle='rgba(255,255,255,.07)';sx.fill();sx.strokeStyle='rgba(246,248,251,.28)';sx.lineWidth=1;sx.stroke();small('COMPRESSOR',331,111,null,'center');
+      sx.lineCap='round';sx.lineJoin='round';sx.strokeStyle='rgba(127,208,240,.26)';sx.lineWidth=5;
+      sx.beginPath();sx.moveTo(100,104);sx.lineTo(132,104);sx.lineTo(132,206);sx.lineTo(96,206);sx.moveTo(132,156);sx.lineTo(160,156);sx.moveTo(216,156);sx.lineTo(286,156);sx.lineTo(286,112);sx.lineTo(300,112);sx.stroke();
+      sx.setLineDash([2,12]);sx.lineDashOffset=-t*22;sx.strokeStyle='rgba(191,234,255,.8)';sx.lineWidth=2.4;sx.stroke();sx.setLineDash([]);sx.lineCap='butt';
+      [[70,104,30,'TANK A'],[70,206,26,'TANK B']].forEach(function(q){sx.fillStyle='rgba(255,255,255,.06)';sx.strokeStyle='rgba(246,248,251,.3)';sx.lineWidth=1;sx.beginPath();sx.arc(q[0],q[1],q[2],0,6.2832);sx.fill();sx.stroke();sx.setLineDash([3,4]);sx.beginPath();sx.arc(q[0],q[1],q[2]-7,0,6.2832);sx.stroke();sx.setLineDash([]);small(q[3],q[0],q[1],null,'center')});
+      var pr=(t%2)/2;sx.strokeStyle=rgba(CS,.6*(1-pr));sx.lineWidth=2;sx.beginPath();sx.arc(188,156,28+pr*16,0,6.2832);sx.stroke();
+      rr(160,134,56,44,6);sx.fillStyle='rgba(127,208,240,.12)';sx.fill();sx.strokeStyle=rgba(CS,.6);sx.lineWidth=1;sx.stroke();small('PUMP 2',188,156,'rgba(246,248,251,.8)','center');
+      tag(146,184,'PUMP 2 · SERVICE IN 6 DAYS',CS,null,1);
+      this.W.forEach(function(w){var iz=w.x>Z.x&&w.x<Z.x+Z.w&&w.y>Z.y&&w.y<Z.y+Z.h,c,txt;
+        if(iz){c=CP;txt='IN RESTRICTED ZONE';al++}else if(w.nh){c=CO;txt='NO HELMET';al++}else{c=CB;txt='HELMET · VEST OK'}
+        sx.fillStyle='#C9772A';sx.beginPath();sx.ellipse(w.x,w.y+1.5,7.5,5,0,0,6.2832);sx.fill();sx.strokeStyle='rgba(255,236,170,.9)';sx.lineWidth=1.2;sx.beginPath();sx.moveTo(w.x-5,w.y+1.5);sx.lineTo(w.x+5,w.y+1.5);sx.stroke();
+        if(w.nh)dot(w.x,w.y-1,3.9,'#3A2A22');else{dot(w.x,w.y-1,4.4,'#FFFFFF');dot(w.x,w.y-1,1.6,'#D7DEE9')}
+        brk(w.x-12,w.y-14,24,28,c,iz?.12+.08*Math.sin(t*6):0);tag(w.x-12,w.y-16,txt,c,iz?'#fff':null)});
+      pill(this.W.length+' WORKERS ON SITE · '+(al?al+(al>1?' ALERTS':' ALERT'):'NO ALERTS'),al?CP:CS)}};
+
+  /* store heat map built from where shoppers walk and stop */
+  var HEAT={label:'LIVE HEAT MAP · STORE 01',
+    init:function(){this.GW=50;this.GH=37;this.h=new Float32Array(50*37);this.off=document.createElement('canvas');this.off.width=50;this.off.height=37;this.oc=this.off.getContext('2d');this.img=this.oc.createImageData(50,37);
+      this.Z=[['FITTING ROOMS',110,40,100,28,2.6],['CASHIER',240,40,70,28,2],['DENIM',24,78,58,118,3],['NEW ARRIVALS',148,104,104,58,5],['ACCESSORIES',318,78,58,88,1.1],['SALE',318,180,58,60,.7],['WINDOW',24,206,84,36,.5]];
+      this.S=[];for(var i=0;i<9;i++)this.S.push(this.spawn(true));for(i=0;i<500;i++)this.step(.1);this.zt=9},
+    pick:function(){var Z=this.Z,tot=0,i;for(i=0;i<Z.length;i++)tot+=Z[i][5];var r=Math.random()*tot;for(i=0;i<Z.length;i++){r-=Z[i][5];if(r<=0)return Z[i]}return Z[0]},
+    tgt:function(s){var z=s.z=this.pick();s.tx=z[1]+6+Math.random()*(z[3]-12);s.ty=z[2]+6+Math.random()*(z[4]-12);s.dw=0;s.wt=.5+Math.random()*(.4+z[5]*.7);s.ex=false},
+    spawn:function(any){var s={x:200,y:258};if(any){var z=this.pick();s.x=z[1]+Math.random()*z[3];s.y=z[2]+Math.random()*z[4]}this.tgt(s);return s},
+    add:function(x,y,a){var h=this.h,cx=x/8,cy=y/8,i0=Math.floor(cx),j0=Math.floor(cy);for(var j=j0-2;j<=j0+2;j++)for(var i=i0-2;i<=i0+2;i++){if(i<0||j<0||i>=50||j>=37)continue;var dx=i+.5-cx,dy=j+.5-cy;h[j*50+i]+=a*Math.exp(-(dx*dx+dy*dy)/2.2)}},
+    step:function(dt){var h=this.h,self=this,k;for(k=0;k<h.length;k++)h[k]*=1-dt*.012;
+      this.S.forEach(function(s){var dx=s.tx-s.x,dy=s.ty-s.y,d=Math.sqrt(dx*dx+dy*dy);
+        if(d>1.5){var m=Math.min(d,26*dt);s.x+=dx/d*m;s.y+=dy/d*m;self.add(s.x,s.y,dt*.3)}
+        else if(s.ex){s.x=200;s.y=258;self.tgt(s)}
+        else{s.dw+=dt;self.add(s.x,s.y,dt);if(s.dw>s.wt){if(Math.random()<.12){s.ex=true;s.tx=200;s.ty=258}else self.tgt(s)}}})},
+    draw:function(t,dt){var h=this.h,mx=2,k,self=this;for(k=0;k<h.length;k++)if(h[k]>mx)mx=h[k];
+      var D=this.img.data;for(k=0;k<h.length;k++){var v=Math.min(1,h[k]/mx),c;
+        if(v<.06)c=[31,167,224,v/.06*50];else if(v<.4){var u=(v-.06)/.34;c=[31+u*202,167-u*91,224-u*73,50+u*90]}else if(v<.78){u=(v-.4)/.38;c=[233+u*9,76+u*69,151-u*116,140+u*50]}else{u=(v-.78)/.22;c=[242+u*13,145+u*69,35+u*105,190+u*35]}
+        D[k*4]=c[0];D[k*4+1]=c[1];D[k*4+2]=c[2];D[k*4+3]=c[3]}
+      this.oc.putImageData(this.img,0,0);
+      rr(16,34,368,216,8);sx.fillStyle='rgba(255,255,255,.02)';sx.fill();
+      this.Z.forEach(function(z){rr(z[1],z[2],z[3],z[4],5);sx.fillStyle='rgba(255,255,255,.035)';sx.fill()});
+      sx.save();rr(16,34,368,216,8);sx.clip();sx.imageSmoothingEnabled=true;sx.drawImage(this.off,0,0,50,37,0,0,400,296);sx.restore();
+      this.zt+=dt;if(this.zt>1){this.zt=0;var sc2=this.Z.map(function(z){var s=0,n=0;for(var j=Math.floor(z[2]/8);j<(z[2]+z[4])/8;j++)for(var i=Math.floor(z[1]/8);i<(z[1]+z[3])/8;i++){s+=h[j*50+i];n++}return s/n});var hi=0,lo=0;sc2.forEach(function(v,i){if(v>sc2[hi])hi=i;if(v<sc2[lo])lo=i});this.hi=hi;this.lo=lo}
+      this.Z.forEach(function(z,i){rr(z[1],z[2],z[3],z[4],5);sx.strokeStyle='rgba(246,248,251,.26)';sx.lineWidth=1;sx.stroke();small(z[0],z[1]+5,z[2]+9,'rgba(246,248,251,.78)');
+        if(i===self.hi)tag(z[1]+3,z[2]+z[4]-3,'HOT SPOT',CO);else if(i===self.lo)tag(z[1]+3,z[2]+z[4]-3,'QUIET',CB,'#fff')});
+      sx.strokeStyle='rgba(246,248,251,.38)';sx.lineWidth=1.5;rr(16,34,368,216,8);sx.stroke();sx.fillStyle=BG;sx.fillRect(172,246,56,8);small('ENTRANCE',200,262,'rgba(246,248,251,.6)','center');
+      this.S.forEach(function(s){dot(s.x,s.y,4.2,'rgba(127,208,240,.35)');dot(s.x,s.y,2.6,'#fff')});
+      camUI(this.label,t,false);F(700,8,8);var hw=sx.measureText('HIGH').width,bx=FX1-12-hw-6-54;
+      sx.textBaseline='middle';sx.fillStyle='rgba(246,248,251,.6)';sx.textAlign='right';sx.fillText('LOW',bx-5,FY0+15.5);sx.textAlign='left';sx.fillText('HIGH',bx+60,FY0+15.5);sx.textBaseline='alphabetic';
+      var g=sx.createLinearGradient(bx,0,bx+54,0);g.addColorStop(0,'rgba(31,167,224,.7)');g.addColorStop(.5,'#E94C97');g.addColorStop(1,'#FFD28A');rr(bx,FY0+12.5,54,6,3);sx.fillStyle=g;sx.fill();
+      pill(this.S.length+' SHOPPERS IN STORE',CP)}};
+
+  /* gym floor: which machines are in use, and usage over the day */
+  var GYM={cam:1,label:'CAM 04 · GYM FLOOR',
+    init:function(){this.M=[
+      {g:'T',x:22,y:46,w:20,h:50,p:.85},{g:'T',x:48,y:46,w:20,h:50,p:.85},{g:'T',x:74,y:46,w:20,h:50,p:.85},{g:'T',x:100,y:46,w:20,h:50,p:.85},
+      {n:1,x:150,y:48,w:52,h:42,p:.75},{n:1,x:236,y:50,w:58,h:34,p:.45},{n:1,x:322,y:56,w:62,h:22,p:.55,dn:1},
+      {g:'R',x:22,y:132,w:74,h:16,p:.22},{g:'R',x:22,y:158,w:74,h:16,p:.22},
+      {n:1,x:150,y:126,w:52,h:42,p:.4},
+      {g:'B',x:252,y:128,w:18,h:30,p:.6},{g:'B',x:278,y:128,w:18,h:30,p:.6},{g:'B',x:304,y:128,w:18,h:30,p:.6}];
+      this.M.forEach(function(m){m.o=Math.random()<m.p;m.t=Math.random()*900;m.nx=1+Math.random()*6});
+      this.U=[{n:'Treadmills',k:'T',v:.84},{n:'Squat rack',k:4,v:.71},{n:'Bikes',k:'B',v:.57},{n:'Rowing',k:'R',v:.19}]},
+    step:function(dt){var M=this.M;M.forEach(function(m){m.nx-=dt;if(m.o)m.t+=dt*20;if(m.nx<=0){var was=m.o;m.o=Math.random()<m.p;if(m.o&&!was)m.t=0;m.nx=2.5+Math.random()*6}});
+      this.U.forEach(function(u){var a=typeof u.k==='number'?[M[u.k]]:M.filter(function(m){return m.g===u.k}),occ=a.filter(function(m){return m.o}).length/a.length;u.v+=(occ-u.v)*dt*.03})},
+    draw:function(t){var M=this.M;
+      rr(12,32,376,166,8);sx.strokeStyle='rgba(246,248,251,.12)';sx.lineWidth=1;sx.stroke();
+      M.forEach(function(m){rr(m.x,m.y,m.w,m.h,4);sx.fillStyle=m.o?'rgba(31,167,224,.16)':'rgba(255,255,255,.05)';sx.fill();sx.strokeStyle=m.o?rgba(CB,.6):'rgba(246,248,251,.22)';sx.lineWidth=1;sx.stroke();
+        if(m.g==='T'){sx.strokeStyle='rgba(246,248,251,.12)';sx.beginPath();for(var yy=m.y+8;yy<m.y+m.h-4;yy+=6){sx.moveTo(m.x+4,yy);sx.lineTo(m.x+m.w-4,yy)}sx.stroke()}
+        if(m.o){var px=m.x+m.w/2,py=m.y+m.h/2;if(m.g==='T')py+=Math.sin(t*9+m.x)*3;if(m.g==='R')px+=Math.sin(t*3+m.y)*12;if(m.g==='B')py+=Math.sin(t*7+m.x)*1.2;person(px,py)}});
+      var G={T:['TREADMILLS'],R:['ROWING'],B:['BIKES']};
+      Object.keys(G).forEach(function(k){var a=M.filter(function(m){return m.g===k}),x0=1e9,y0=1e9,x1=0,y1=0,on=0;a.forEach(function(m){x0=Math.min(x0,m.x);y0=Math.min(y0,m.y);x1=Math.max(x1,m.x+m.w);y1=Math.max(y1,m.y+m.h);if(m.o)on++});
+        var c=on?CB:'#4A5D7A';brk(x0-4,y0-4,x1-x0+8,y1-y0+8,c);tag(x0-4,y0-6,G[k][0]+' '+on+'/'+a.length+' IN USE',c,on?null:'#E8EEF7')});
+      var NM=['SQUAT RACK','CABLE MACHINE','BENCH','LEG PRESS'],ni=0;
+      M.forEach(function(m){if(!m.n)return;var nm=NM[ni++],c=m.o?CB:'#4A5D7A',txt=m.o?'IN USE '+mmss(m.t):'FREE';brk(m.x-4,m.y-4,m.w+8,m.h+8,c);
+        if(m.dn)tag(m.x-4,m.y+m.h+6,txt,c,m.o?null:'#E8EEF7',1);else tag(m.x-4,m.y-6,txt,c,m.o?null:'#E8EEF7');
+        small(nm,m.x+m.w/2,m.dn?m.y-9:m.y+m.h+11,'rgba(246,248,251,.62)','center')});
+      rr(12,206,376,76,8);sx.fillStyle='rgba(255,255,255,.04)';sx.fill();
+      var best=this.U.slice().sort(function(a,b){return b.v-a.v})[0];
+      small('USAGE TODAY',22,218,CS);small('BUSIEST: '+best.n.toUpperCase(),378,218,'rgba(246,248,251,.6)','right');
+      this.U.forEach(function(u,i){var y=232+i*14;F(600,8.4,8.2);sx.fillStyle='rgba(246,248,251,.8)';sx.textBaseline='middle';sx.fillText(u.n,22,y);
+        rr(98,y-3,236,6,3);sx.fillStyle='rgba(255,255,255,.08)';sx.fill();var g=sx.createLinearGradient(98,0,334,0);g.addColorStop(0,CB);g.addColorStop(1,CS);rr(98,y-3,Math.max(6,236*u.v),6,3);sx.fillStyle=g;sx.fill();
+        sx.textAlign='right';sx.fillStyle='#F6F8FB';sx.fillText(Math.round(u.v*100)+'%',378,y);sx.textAlign='left';sx.textBaseline='alphabetic'})}};
+
+  /* clinic waiting time: what happened so far, the forecast and an early warning */
+  var HC={A:[6,8,11,15,19,23,27],Fc:[27,31,35,33,28,22,18,17,20,24,26,23,19,15,12,10,8,7,6],
+    init:function(){this.ph=0},step:function(dt){this.ph=(this.ph+dt/9)%1},
+    draw:function(t){var A=this.A,Fc=this.Fc,ph=reduce?1:this.ph,X=function(i){return 40+i*348/24},Y=function(v){return 214-v/45*164};
+      function cl(v){return v<0?0:v>1?1:v}
+      dot(FX0+15,FY0+16,3.4,CS);var fs=F(700,8.4,8.2);sx.textBaseline='middle';sx.fillStyle='rgba(246,248,251,.9)';sx.fillText('WAITING TIME · OUTPATIENT CLINIC',FX0+24,FY0+16.5);sx.textAlign='right';sx.fillStyle='rgba(127,208,240,.9)';sx.fillText('TODAY',FX1-12,FY0+16.5);sx.textAlign='left';
+      [0,15,30,45].forEach(function(v){sx.strokeStyle='rgba(246,248,251,.08)';sx.lineWidth=1;sx.beginPath();sx.moveTo(40,Y(v));sx.lineTo(388,Y(v));sx.stroke();small(v+(v===45?' MIN':''),34,Y(v),'rgba(246,248,251,.5)','right')});
+      [['8AM',0],['11AM',6],['2PM',12],['5PM',18],['8PM',24]].forEach(function(q){small(q[0],X(q[1]),228,'rgba(246,248,251,.5)','center')});
+      sx.setLineDash([6,5]);sx.strokeStyle=rgba(CO,.85);sx.lineWidth=1.5;sx.beginPath();sx.moveTo(40,Y(30));sx.lineTo(388,Y(30));sx.stroke();sx.setLineDash([]);small('TARGET 30 MIN',386,Y(30)-8,'#FFB25C','right');
+      function path(pts,i0,fr){var n=(pts.length-1)*fr,k=Math.floor(n),r=n-k;sx.beginPath();sx.moveTo(X(i0),Y(pts[0]));for(var i=1;i<=k;i++)sx.lineTo(X(i0+i),Y(pts[i]));if(k<pts.length-1&&r>0)sx.lineTo(X(i0+k+r),Y(pts[k]+(pts[k+1]-pts[k])*r));return [X(i0+k+r),k]}
+      var fa=cl(ph/.3),ff=cl((ph-.32)/.26),fc=cl((ph-.62)/.08);
+      var e=path(A,0,fa);var g=sx.createLinearGradient(0,Y(30),0,214);g.addColorStop(0,'rgba(31,167,224,.3)');g.addColorStop(1,'rgba(31,167,224,0)');sx.lineTo(e[0],214);sx.lineTo(40,214);sx.closePath();sx.fillStyle=g;sx.fill();
+      path(A,0,fa);sx.strokeStyle=CB;sx.lineWidth=2.6;sx.lineJoin='round';sx.stroke();
+      if(fa>=1){sx.setLineDash([3,4]);sx.strokeStyle='rgba(246,248,251,.35)';sx.lineWidth=1;sx.beginPath();sx.moveTo(X(6),46);sx.lineTo(X(6),214);sx.stroke();sx.setLineDash([]);tag(X(6)-14,46,'NOW','#F6F8FB',null,1);dot(X(6),Y(27),4.5,CB);dot(X(6),Y(27),2,'#fff')}
+      if(ff>0){sx.setLineDash([5,5]);path(Fc,6,ff);sx.strokeStyle=CS;sx.lineWidth=2;sx.stroke();sx.setLineDash([]);small('FORECAST',X(9),Y(37)-6,CS,'center')}
+      if(ff>=1){var cx=X(6.75),cy=Y(30),pr=(t%1.4)/1.4;sx.strokeStyle=rgba(CO,.7*(1-pr));sx.lineWidth=2;sx.beginPath();sx.arc(cx,cy,5+pr*12,0,6.2832);sx.stroke();dot(cx,cy,4.5,CO)}
+      if(fc>0){sx.globalAlpha=fc;rr(12,240,376,42,9);sx.fillStyle='rgba(242,145,35,.14)';sx.fill();sx.strokeStyle=rgba(CO,.55);sx.lineWidth=1;sx.stroke();
+        F(700,9.6,8.8);sx.fillStyle='#F6F8FB';sx.textBaseline='middle';sx.fillText('Waits will pass 30 min at about 11:20',24,254);F(600,8.8,8);sx.fillStyle='#FFB25C';sx.fillText('Suggested now: open counter 3 and text late patients',24,270);sx.textBaseline='alphabetic';sx.globalAlpha=1}}};
+
+  var SCN={rest:REST,oil:OIL,heat:HEAT,gym:GYM,health:HC},scene=null,cur=-1,stok=0,auto=true,left=0,sVis=false,hov=false,sLast=0,sT=0;
+  function sDraw(){if(!cw||!scene)return;sx.setTransform(cdp,0,0,cdp,0,0);sx.fillStyle=BG;sx.fillRect(0,0,cw,ch);sx.setTransform(cdp*sc,0,0,cdp*sc,cdp*ox,cdp*oy);
+    var x0=-ox/sc,x1=(cw-ox)/sc,y0=-oy/sc,y1=(ch-oy)/sc,x,y;sx.strokeStyle='rgba(127,208,240,.05)';sx.lineWidth=1;sx.beginPath();for(x=Math.floor(x0/20)*20;x<x1;x+=20){sx.moveTo(x,y0);sx.lineTo(x,y1)}for(y=Math.floor(y0/20)*20;y<y1;y+=20){sx.moveTo(x0,y);sx.lineTo(x1,y)}sx.stroke();
+    sx.textAlign='left';sx.textBaseline='alphabetic';sx.setLineDash([]);sx.globalAlpha=1;
+    scene.draw(sT,sDt);if(scene.cam){scanFx(sT);camUI(scene.label,sT)}}
+  var sDt=0;
+  function sLoop(ts){requestAnimationFrame(sLoop);if(!scene||!sVis){sLast=0;return}var dt=sLast?Math.min(.05,(ts-sLast)/1000):0;sLast=ts;sDt=dt;if(!reduce){sT+=dt;scene.step(dt)}sDraw()}
+  requestAnimationFrame(sLoop);
+
+  function later(fn,ms,tok){setTimeout(function(){if(tok===stok)fn()},ms)}
+  function runChat(D,tok){var C=D.chat;
+    SH.innerHTML='<div class="chat"><div class="chd"><span class="av">AI</span><div><b>'+esc(C.t)+'</b><small>'+(C.lock?LOCK:'')+esc(C.sub)+'</small></div><em>Online</em></div><div class="cbody"></div></div>';
+    var body=SH.querySelector('.cbody'),i=0;
+    function add(m){var el=document.createElement('div');
+      if(m.r==='c'){el.className='ccard';el.innerHTML='<b>'+esc(m.t)+'</b><p>'+esc(m.x)+'</p>'+m.tags.map(function(x){return '<span>'+esc(x)+'</span>'}).join('')}
+      else{el.className='bub '+m.r;if(m.ar)el.setAttribute('dir','rtl');el.innerHTML=esc(m.x)+(m.src?'<span class="src">'+DOCI+'Source: '+esc(m.src)+'</span>':'')+(m.ap?'<span class="src ap">'+CHKI+esc(m.ap)+'</span>':'')}
+      body.appendChild(el);if(body.scrollHeight>body.clientHeight)body.scrollTo({top:body.scrollHeight,behavior:reduce?'auto':'smooth'})}
+    if(reduce){C.m.forEach(add);return}
+    function next(){if(i>=C.m.length){later(function(){runChat(D,tok)},5200,tok);return}var m=C.m[i++];
+      if(m.r==='a'){var ty=document.createElement('div');ty.className='typing';ty.innerHTML='<i></i><i></i><i></i>';body.appendChild(ty);if(body.scrollHeight>body.clientHeight)body.scrollTo({top:body.scrollHeight,behavior:'smooth'});later(function(){ty.remove();add(m);later(next,1700,tok)},1000,tok)}
+      else{add(m);later(next,m.r==='u'?700:1500,tok)}}
+    later(next,350,tok)}
+  function runDoc(D,tok){var O=D.doc,w=[92,100,84,96,70,100,88,60],ls='';w.forEach(function(x,i){ls+='<i'+(i===2||i===5?' class="hl"':'')+' style="width:'+x+'%"></i>'});
+    SH.innerHTML='<div class="docm"><div class="paper" dir="rtl"><h5>'+esc(O.h)+'</h5><p>'+esc(O.sub)+'</p>'+ls+'<span class="stamp"></span><span class="beam"></span></div><div class="fields"><p class="fh">Read by AI</p></div></div>';
+    var box=SH.querySelector('.fields'),i=0;
+    function add(f){var el=document.createElement('div');el.className='fld'+(f[2]?' '+f[2]:'');el.innerHTML='<small>'+esc(f[0])+'</small><span>'+esc(f[1])+'</span>';box.appendChild(el);if(box.scrollHeight>box.clientHeight)box.scrollTo({top:box.scrollHeight,behavior:reduce?'auto':'smooth'})}
+    if(reduce){O.f.forEach(add);return}
+    function next(){if(i>=O.f.length){later(function(){runDoc(D,tok)},5000,tok);return}add(O.f[i++]);later(next,800,tok)}
+    later(next,900,tok)}
+
+  SI.innerHTML=IND.map(function(D,i){return '<button role="tab" aria-selected="false" style="--c:'+D.c+'"><i></i>'+esc(D.s)+'</button>'}).join('');
+  function setInd(i){cur=i;stok++;var D=IND[i];left=D.d;SI.style.setProperty('--dur',D.d+'ms');
+    [].forEach.call(SI.children,function(b,j){b.setAttribute('aria-selected',j===i?'true':'false')});
+    var b=SI.children[i];if(SI.scrollWidth>SI.clientWidth+4)SI.scrollTo({left:Math.max(0,b.offsetLeft-(SI.clientWidth-b.offsetWidth)/2),behavior:'smooth'});
+    ST.style.setProperty('--c',D.c);
+    ST.innerHTML='<div class="shd"><p class="si">'+esc(D.n)+'</p><span class="eg">Illustrative example</span></div><h3>'+esc(D.h)+'</h3><dl class="pfg"><div><dt>The problem</dt><dd>'+esc(D.p)+'</dd></div><div><dt>What AI does</dt><dd>'+esc(D.a)+'</dd></div><div><dt>What you get</dt><dd><ul>'+D.g.map(function(x){return '<li>'+esc(x)+'</li>'}).join('')+'</ul></dd></div></dl><p class="bw">Built with'+D.b.map(function(x){return ' <span>'+esc(x)+'</span>'}).join('')+'</p>';
+    ST.classList.remove('sw');void ST.offsetWidth;ST.classList.add('sw');
+    if(SCN[D.v]){SV.classList.remove('html');SH.innerHTML='';scene=SCN[D.v];scene.init();sT=0;sSize();sDraw()}
+    else{scene=null;SV.classList.add('html');if(D.v==='doc')runDoc(D,stok);else runChat(D,stok)}}
+  function stopAuto(){auto=false;SI.classList.remove('auto','paused')}
+  SI.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;stopAuto();setInd([].indexOf.call(SI.children,b))});
+  SI.addEventListener('touchstart',stopAuto,{passive:true});
+  var SOL=document.getElementById('sol');
+  SOL.addEventListener('pointerenter',function(e){if(e.pointerType==='mouse')hov=true});SOL.addEventListener('pointerleave',function(){hov=false});
+  if('IntersectionObserver' in window)new IntersectionObserver(function(es){sVis=es[0].isIntersecting},{threshold:.2}).observe(SV);else sVis=true;
+  if('ResizeObserver' in window)new ResizeObserver(function(){sSize();sDraw()}).observe(SV);else window.addEventListener('resize',function(){sSize();sDraw()});
+  /* move to the next industry every few seconds until someone picks one */
+  setInterval(function(){if(!auto||cur<0)return;var run=sVis&&!hov&&!document.hidden;SI.classList.toggle('paused',!run);if(!run)return;left-=100;if(left<=0)setInd((cur+1)%IND.length)},100);
+  if(reduce)stopAuto();
+  setInd(0);
 })();
 </script>
 </body>
