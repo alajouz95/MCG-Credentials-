@@ -57,7 +57,7 @@ Plain visits to `thisismcg.com` open with a short scroll intro (a spark explodes
 
 ## Private client pages (`clients/`)
 
-Client previews that need a password live under `clients/<name>/`, for example `clients/kromozone/` (the Kromo Zone showroom walkthrough). The whole build is compressed and encrypted with the password, so the files in this public repo can't be read without it. To add one:
+Client previews that need a password live under `clients/<name>/`, for example `clients/kromozone/` (Kromo Zone showroom walkthrough) and `clients/btb/` (Bumper to Bumper booth walkthrough). The whole build is compressed and encrypted with the password, so the files in this public repo can't be read without it. To add one:
 
 ```
 KZ_PASSWORD='the-password' python3 tools/protect_client.py "<build folder>" clients/<name> "<Page name>"
