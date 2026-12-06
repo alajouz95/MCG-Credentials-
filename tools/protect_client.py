@@ -8,6 +8,8 @@ The client opens the page, types the password, and the build is decrypted in the
 Usage:
   KZ_PASSWORD='the-password' python3 tools/protect_client.py <build folder> clients/<slug> "<Page name>"
 The password is read from the environment so it never lands in shell history or the repo.
+Add KZ_NO_BLOOM=1 to switch off the three.js bloom (glow) pass. On some Mac graphics chips a single bad
+pixel gets spread by bloom into a large black block, so builds that show that get it switched off.
 """
 import base64, gzip, html, json, os, re, secrets, sys
 from cryptography.hazmat.primitives import hashes
@@ -36,6 +38,19 @@ def build_payload(src):
             scripts.append(inline)
     body = re.sub(r'<script[^>]*>.*?</script>', '', body, flags=re.S)
     return {'title': html.unescape(title.group(1).strip()) if title else '', 'head': head_css, 'body': body, 'scripts': scripts}
+
+
+BLOOM = re.compile(r'\w+\.addPass\(new \w+\(new \w+\(256,256\),[\d.]+,[\d.]+,[\d.]+\)\);')
+
+
+def drop_bloom(payload):
+    code = [i for i, js in enumerate(payload['scripts']) if 'addPass(' in js]  # skip the big model files
+    hits = sum(len(BLOOM.findall(payload['scripts'][i])) for i in code)
+    if hits != 1:
+        sys.exit(f'Expected one bloom pass to switch off, found {hits}.')
+    for i in code:
+        payload['scripts'][i] = BLOOM.sub('', payload['scripts'][i])
+    return payload
 
 
 def encrypt(data, password):
@@ -140,7 +155,10 @@ def main():
     password = os.environ.get('KZ_PASSWORD', '')
     if len(password) < 10:
         sys.exit('Set KZ_PASSWORD to a password of at least 10 characters.')
-    payload = json.dumps(build_payload(src), ensure_ascii=False).encode('utf-8')
+    built = build_payload(src)
+    if os.environ.get('KZ_NO_BLOOM') == '1':
+        built = drop_bloom(built)
+    payload = json.dumps(built, ensure_ascii=False).encode('utf-8')
     salt, iv, ct = encrypt(gzip.compress(payload, 9), password)
     os.makedirs(out, exist_ok=True)
     open(os.path.join(out, 'payload.bin'), 'wb').write(ct)
