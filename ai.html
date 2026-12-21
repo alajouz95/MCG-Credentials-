@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#071630">
 <title>MCG AI · Enterprise AI Transformation</title>
-<meta name="description" content="MCG AI: MCG AI 7, private AI that does the work in the cloud, hybrid or fully private, and MCG AI Vision, intelligence from the cameras you already have. Plus AI consulting, training and custom builds, in Kuwait.">
+<meta name="description" content="MCG AI: MCG AI 7, private AI that does the work in the cloud, hybrid or fully private, MCG AI Vision, intelligence from the cameras you already have, and MCG Media, one platform for video, live streams, digital signage and alerts. Plus AI consulting, training and custom builds, in Kuwait.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Tajawal:wght@500;700&display=swap">
@@ -375,7 +375,8 @@ a.kb:hover{transform:translateY(-3px);background:rgba(255,255,255,.07)}
 @media (min-width:1060px){.nav{display:flex;align-items:center;gap:24px;margin:0 22px 0 auto}.nav a{font-weight:600;font-size:13px;color:var(--mist);text-decoration:none;transition:color .2s}.nav a:hover{color:var(--ink)}}
 /* start here */
 .pick{margin-top:30px;display:grid;grid-template-columns:1fr;gap:12px}
-@media (min-width:860px){.pick{grid-template-columns:repeat(3,1fr);gap:16px}}
+@media (min-width:760px){.pick{grid-template-columns:repeat(2,1fr);gap:16px}}
+@media (min-width:1180px){.pick{grid-template-columns:repeat(4,1fr)}}
 .pk{position:relative;display:flex;flex-direction:column;padding:24px 22px 20px;border-radius:22px;background:linear-gradient(160deg,color-mix(in srgb,var(--c) 18%,transparent),rgba(255,255,255,.03) 62%);box-shadow:inset 0 0 0 1px var(--line);text-decoration:none;color:var(--ink);transition:transform .3s,box-shadow .3s}
 .pk:hover{transform:translateY(-4px);box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--c) 60%,transparent),0 20px 44px rgba(0,0,0,.3)}
 .pk .qt{font-weight:600;font-style:italic;font-size:13.5px;color:var(--c)}
@@ -411,6 +412,18 @@ a.kb:hover{transform:translateY(-3px);background:rgba(255,255,255,.07)}
 .vf b::before{content:"";flex:none;width:8px;height:8px;border-radius:50%;background:var(--pink);box-shadow:0 0 10px var(--pink)}
 .vf span{display:block;margin-top:5px;font-size:13.5px;color:var(--mist)}
 .vis2{background:linear-gradient(180deg,transparent,rgba(233,76,151,.06) 30%,rgba(233,76,151,.06) 70%,transparent)}
+.med2{background:linear-gradient(180deg,transparent,rgba(242,145,35,.05) 30%,rgba(242,145,35,.05) 70%,transparent)}
+.brain.or2{border-color:rgba(242,145,35,.42);background:radial-gradient(45% 55% at 50% 50%,rgba(242,145,35,.12),transparent 75%)}
+.brain.or2 .bnet{background:#1A1A2A;color:#F7B267;box-shadow:inset 0 0 0 1px rgba(242,145,35,.42)}
+.brain.or2 .bout span{background:rgba(242,145,35,.12);box-shadow:inset 0 0 0 1px rgba(242,145,35,.36)}
+.brain.or2 .borb .r1{border-color:rgba(242,145,35,.55)}
+.brain.or2 .borb .r2{border-color:rgba(233,76,151,.55)}
+.brain.or2 .borb b{background:radial-gradient(circle at 36% 32%,#fff 0%,#FFE2BF 10%,#F29123 42%,rgba(233,76,151,.85) 74%,rgba(233,76,151,0) 76%);box-shadow:0 0 60px 14px rgba(242,145,35,.3)}
+.brain.or2 .bcore em{color:#F7B267}
+.vf.or3 b::before{background:var(--orange);box-shadow:0 0 10px var(--orange)}
+.btn.pri.orng{background:var(--orange);color:#081A35}
+.who{margin-top:18px;display:flex;flex-wrap:wrap;align-items:center;gap:8px;font-weight:700;font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--mist-2)}
+.who span{padding:7px 12px;border-radius:999px;background:rgba(255,255,255,.06);box-shadow:inset 0 0 0 1px var(--line);font-weight:600;font-size:13px;letter-spacing:0;text-transform:none;color:var(--ink)}
 .brain.pk2{border-color:rgba(233,76,151,.42);background:radial-gradient(45% 55% at 50% 50%,rgba(233,76,151,.14),transparent 75%)}
 .brain.pk2 .bnet{background:#160F2E;color:#F57BB5;box-shadow:inset 0 0 0 1px rgba(233,76,151,.42)}
 .brain.pk2 .bout span{background:rgba(233,76,151,.13);box-shadow:inset 0 0 0 1px rgba(233,76,151,.36)}
@@ -426,11 +439,12 @@ a.kb:hover{transform:translateY(-3px);background:rgba(255,255,255,.07)}
 .ir b{font-weight:700;font-size:16px}
 .ir span{--c:var(--sky);position:relative;padding-left:14px;font-size:14px;color:var(--mist)}
 .ir span+span{--c:#F57BB5}
+.ir span+span+span{--c:#F7B267}
 .ir span::before{content:attr(data-l);display:block;font-weight:700;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--c)}
 .ir span::after{content:"";position:absolute;left:0;top:3px;bottom:3px;width:3px;border-radius:2px;background:var(--c)}
 @media (min-width:860px){
   .ih{display:grid;background:rgba(255,255,255,.05)}
-  .ih,.ir{grid-template-columns:.9fr 1.3fr 1.3fr;gap:24px;padding:18px 26px;align-items:center}
+  .ih,.ir{grid-template-columns:.8fr 1fr 1fr 1fr;gap:24px;padding:18px 26px;align-items:center}
   .ih span{font-weight:700;font-size:15px}
   .ih span:first-child{font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--mist-2)}
   .ih small{display:block;margin-top:2px;font-weight:500;font-size:12.5px;color:var(--mist)}
@@ -439,7 +453,7 @@ a.kb:hover{transform:translateY(-3px);background:rgba(255,255,255,.07)}
 }
 /* demo links */
 .demos{margin-top:24px;display:grid;grid-template-columns:1fr;gap:10px;text-align:left}
-@media (min-width:760px){.demos{grid-template-columns:repeat(3,1fr)}}
+@media (min-width:760px){.demos{grid-template-columns:repeat(2,1fr)}}
 .demos a{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:16px 18px;border-radius:16px;background:rgba(255,255,255,.06);box-shadow:inset 3px 0 0 var(--c),inset 0 0 0 1px var(--line);text-decoration:none;color:var(--ink);transition:transform .25s}
 .demos a:hover{transform:translateY(-2px)}
 .demos b{font-weight:700;font-size:15px}
@@ -455,7 +469,7 @@ a.kb:hover{transform:translateY(-3px);background:rgba(255,255,255,.07)}
 <header class="top" id="top">
   <div class="wrap">
     <a class="brand" href="./?nointro" aria-label="MCG home"><img src="assets/logo_white.webp" alt="MCG"><span>AI</span></a>
-    <nav class="nav" aria-label="Sections"><a href="#start">Find your solution</a><a href="#ai7">Private AI</a><a href="#vision">Video AI</a><a href="#services">Services</a><a href="#industries">Industries</a></nav>
+    <nav class="nav" aria-label="Sections"><a href="#start">Find your solution</a><a href="#ai7">Private AI</a><a href="#vision">Video AI</a><a href="#media">Video &amp; screens</a><a href="#services">Services</a><a href="#industries">Industries</a></nav>
     <a class="tbtn" href="#talk">Talk to us</a>
   </div>
 </header>
@@ -468,7 +482,7 @@ a.kb:hover{transform:translateY(-3px);background:rgba(255,255,255,.07)}
     <h1 class="rv" style="--d:.08s"><img class="lg" src="assets/logo_white.webp" alt="MCG"> <em>AI</em></h1>
     <p class="sub rv" style="--d:.16s">Enterprise AI Transformation</p>
     <p class="promise rv" style="--d:.22s">Tell us the problem.<br><em>We'll solve it with AI.</em></p>
-    <p class="lede rv" style="--d:.28s">Two enterprise platforms, each built for a different job, plus the consulting, training and support to make AI work across your organisation.</p>
+    <p class="lede rv" style="--d:.28s">Three enterprise platforms, each built for a different job, plus the consulting, training and support to make AI work across your organisation.</p>
     <div class="ctas rv" style="--d:.34s">
       <a class="btn pri" href="#start">Find the right solution <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg></a>
       <a class="btn sec" href="assessment/">Take the AI Readiness Assessment</a>
@@ -485,7 +499,8 @@ a.kb:hover{transform:translateY(-3px);background:rgba(255,255,255,.07)}
     <div class="pick">
       <a class="pk rv" href="#ai7" style="--c:var(--sky)"><span class="qt">“Our people spend hours on…”</span><b>Work with documents, data and systems</b><span>Answering from policies, drafting, research, reporting and routine tasks, deployed in the cloud, hybrid or fully private.</span><em><span><img class="lg" src="assets/logo_white.webp" alt="MCG"> AI 7</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></em></a>
       <a class="pk rv" href="#vision" style="--c:var(--pink);--d:.06s"><span class="qt">“We need to know what's happening at…”</span><b>Understand what your cameras see</b><span>Safety events, people counts, occupancy and alerts from the IP cameras you already have.</span><em><span><img class="lg" src="assets/logo_white.webp" alt="MCG"> AI Vision</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></em></a>
-      <a class="pk rv" href="#services" style="--c:var(--orange);--d:.12s"><span class="qt">“We're not sure where to start”</span><b>Strategy, training or a custom build</b><span>Readiness assessments, roadmaps, team training and custom AI projects, with or without a platform.</span><em><span><img class="lg" src="assets/logo_white.webp" alt="MCG"> AI Services</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></em></a>
+      <a class="pk rv" href="#media" style="--c:var(--orange);--d:.12s"><span class="qt">“We need to reach people on every screen…”</span><b>Run your video, screens and alerts</b><span>Video on demand, live streams, TV channels, digital signage and urgent alerts, managed from one platform.</span><em><span><img class="lg" src="assets/logo_white.webp" alt="MCG"> Media</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></em></a>
+      <a class="pk rv" href="#services" style="--c:var(--sky);--d:.18s"><span class="qt">“We're not sure where to start”</span><b>Strategy, training or a custom build</b><span>Readiness assessments, roadmaps, team training and custom AI projects, with or without a platform.</span><em><span><img class="lg" src="assets/logo_white.webp" alt="MCG"> AI Services</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></em></a>
     </div>
   </div>
 </section>
@@ -598,6 +613,29 @@ a.kb:hover{transform:translateY(-3px);background:rgba(255,255,255,.07)}
   </div>
 </section>
 
+<section class="med2" id="media">
+  <div class="wrap">
+    <p class="k rv">Product 03 · Video &amp; screens</p>
+    <h2 class="rv">Every screen and every video, from one platform.</h2>
+    <p class="intro-p rv">MCG Media brings video on demand, live streaming, TV channels, digital signage and urgent alerts into one platform, with courses and quizzes built in. It's made for screen operators, universities and any organisation that needs to reach people on every screen.</p>
+    <a class="btn pri orng cta1 rv" href="mailto:info@mcgmasters.com?subject=MCG%20Media%20demo">Request an MCG Media demo <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
+    <div class="brain or2 rv" style="--d:.1s">
+      <p class="bnet"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="2" y="4" width="20" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg>Arabic &amp; English</p>
+      <div class="bcol bin"><p class="bh">What goes in</p><span style="--i:0">Videos &amp; live streams</span><span style="--i:1">TV channels (IPTV)</span><span style="--i:2">Screen layouts &amp; playlists</span><span style="--i:3">Courses &amp; quizzes</span></div>
+      <div class="bcore"><div class="borb" aria-hidden="true"><i class="r1"></i><i class="r2"></i><b></b></div><strong><img class="lg" src="assets/logo_white.webp" alt="MCG"> Media</strong><em>One platform</em></div>
+      <div class="bcol bout"><p class="bh">Where it goes</p><span style="--i:0">Screens &amp; digital signage</span><span style="--i:1">A web player for every viewer</span><span style="--i:2">Urgent alerts on every screen</span><span style="--i:3">Reports on what gets watched</span></div>
+    </div>
+    <div class="vf or3">
+      <div class="rv"><b>Video on demand &amp; live</b><span>Upload videos or go live, organise them into channels and schedule what plays when.</span></div>
+      <div class="rv" style="--d:.05s"><b>Digital signage</b><span>Ready-made screen layouts that mix video, images, text, news feeds, weather and web pages.</span></div>
+      <div class="rv" style="--d:.1s"><b>Priority alerts</b><span>Push an urgent message to every screen, or only to the zones you choose.</span></div>
+      <div class="rv"><b>IPTV</b><span>Live TV channels delivered across your network, alongside your own content.</span></div>
+      <div class="rv" style="--d:.05s"><b>Courses, quizzes &amp; presentations</b><span>Turn videos into training, with assignments, scores and quizzes.</span></div>
+      <div class="rv" style="--d:.1s"><b>Control &amp; reports</b><span>Active Directory and single sign-on, user roles, closed captions and reports on what gets watched.</span></div>
+    </div>
+    <p class="who rv">Built for <span>Screen &amp; DOOH operators</span><span>Universities &amp; schools</span><span>Corporate &amp; government</span><span>Hospitals, hotels &amp; banks</span></p>
+  </div>
+</section>
 <section id="solutions">
   <div class="wrap">
     <p class="k rv">What we can build</p>
@@ -616,7 +654,7 @@ a.kb:hover{transform:translateY(-3px);background:rgba(255,255,255,.07)}
   <div class="wrap">
     <p class="k rv"><img class="lg" src="assets/logo_white.webp" alt="MCG"> AI Services</p>
     <h2 class="rv">Four ways we help you put AI to work.</h2>
-    <p class="intro-p rv">Use our services on their own, or alongside MCG AI 7 or MCG AI Vision.</p>
+    <p class="intro-p rv">Use our services on their own, or alongside MCG AI 7, MCG AI Vision or MCG Media.</p>
     <div class="vgrid">
       <article class="v rv" style="--c:var(--blue)">
         <span class="n">01</span>
@@ -632,7 +670,7 @@ a.kb:hover{transform:translateY(-3px);background:rgba(255,255,255,.07)}
         <h3>AI as a Service</h3>
         <p class="t">AI that runs inside your business.</p>
         <p>We deploy and run MCG AI 7 and MCG AI Vision inside your business, connect them to your systems and keep them up to date.</p>
-        <ul><li>MCG AI 7 &amp; MCG AI Vision deployment</li><li>Department agents &amp; automations</li><li>Systems integration</li><li>Hosting &amp; managed support</li><li>Regular model updates</li></ul>
+        <ul><li>MCG AI 7, MCG AI Vision &amp; MCG Media deployment</li><li>Department agents &amp; automations</li><li>Systems integration</li><li>Hosting &amp; managed support</li><li>Regular model updates</li></ul>
       </article>
       <article class="v rv" style="--c:var(--pink)">
         <span class="n">03</span>
@@ -658,15 +696,16 @@ a.kb:hover{transform:translateY(-3px);background:rgba(255,255,255,.07)}
   <div class="wrap">
     <p class="k rv">Industries</p>
     <h2 class="rv">Which product fits your sector.</h2>
-    <p class="intro-p rv">Typical starting points. Most organisations begin with one platform and add the other later.</p>
+    <p class="intro-p rv">Typical starting points. Most organisations begin with one platform and add the others later.</p>
     <div class="itab rv" style="--d:.08s">
-      <div class="ih"><span>Sector</span><span><i style="background:var(--sky)"></i><img class="lg" src="assets/logo_white.webp" alt="MCG"> AI 7<small>Private AI for your work</small></span><span><i style="background:var(--pink)"></i><img class="lg" src="assets/logo_white.webp" alt="MCG"> AI Vision<small>Intelligence from your cameras</small></span></div>
-      <div class="ir"><b>Government &amp; defence</b><span data-l="MCG AI 7">Document workflows and internal research, air-gapped</span><span data-l="MCG AI Vision">Facility monitoring and incident alerts</span></div>
-      <div class="ir"><b>Banking &amp; finance</b><span data-l="MCG AI 7">Policy analysis and governed operations</span><span data-l="MCG AI Vision">Branch occupancy and security monitoring</span></div>
-      <div class="ir"><b>Oil, gas &amp; energy</b><span data-l="MCG AI 7">Procedures, reporting and technical research</span><span data-l="MCG AI Vision">Site safety, fire and smoke detection</span></div>
-      <div class="ir"><b>Healthcare</b><span data-l="MCG AI 7">Admin workflows and authorised knowledge access</span><span data-l="MCG AI Vision">Occupancy and facility monitoring</span></div>
-      <div class="ir"><b>Retail &amp; hospitality</b><span data-l="MCG AI 7">Business reporting and internal workflows</span><span data-l="MCG AI Vision">Footfall, queues and occupancy analytics</span></div>
-      <div class="ir"><b>Telecom &amp; education</b><span data-l="MCG AI 7">Knowledge, research and admin work</span><span data-l="MCG AI Vision">Campus and site safety alerts</span></div>
+      <div class="ih"><span>Sector</span><span><i style="background:var(--sky)"></i><img class="lg" src="assets/logo_white.webp" alt="MCG"> AI 7<small>Private AI for your work</small></span><span><i style="background:var(--pink)"></i><img class="lg" src="assets/logo_white.webp" alt="MCG"> AI Vision<small>Intelligence from your cameras</small></span><span><i style="background:var(--orange)"></i><img class="lg" src="assets/logo_white.webp" alt="MCG"> Media<small>Video, screens &amp; alerts</small></span></div>
+      <div class="ir"><b>Government &amp; defence</b><span data-l="MCG AI 7">Document workflows and internal research, air-gapped</span><span data-l="MCG AI Vision">Facility monitoring and incident alerts</span><span data-l="MCG Media">Internal TV, live addresses and building-wide alerts</span></div>
+      <div class="ir"><b>Banking &amp; finance</b><span data-l="MCG AI 7">Policy analysis and governed operations</span><span data-l="MCG AI Vision">Branch occupancy and security monitoring</span><span data-l="MCG Media">Branch screens, promotions and staff training</span></div>
+      <div class="ir"><b>Oil, gas &amp; energy</b><span data-l="MCG AI 7">Procedures, reporting and technical research</span><span data-l="MCG AI Vision">Site safety, fire and smoke detection</span><span data-l="MCG Media">Safety training, courses and site-wide alerts</span></div>
+      <div class="ir"><b>Healthcare</b><span data-l="MCG AI 7">Admin workflows and authorised knowledge access</span><span data-l="MCG AI Vision">Occupancy and facility monitoring</span><span data-l="MCG Media">Waiting-room screens, staff training and alerts</span></div>
+      <div class="ir"><b>Retail &amp; hospitality</b><span data-l="MCG AI 7">Business reporting and internal workflows</span><span data-l="MCG AI Vision">Footfall, queues and occupancy analytics</span><span data-l="MCG Media">In-store and in-room screens, menus and promotions</span></div>
+      <div class="ir"><b>Telecom &amp; education</b><span data-l="MCG AI 7">Knowledge, research and admin work</span><span data-l="MCG AI Vision">Campus and site safety alerts</span><span data-l="MCG Media">Lecture video, live events, courses and campus screens</span></div>
+      <div class="ir"><b>Screen &amp; media operators</b><span data-l="MCG AI 7">Reporting and internal workflows</span><span data-l="MCG AI Vision">Audience counts in front of screens</span><span data-l="MCG Media">Content, playlists and zones across every screen</span></div>
     </div>
   </div>
 </section>
@@ -739,7 +778,8 @@ a.kb:hover{transform:translateY(-3px);background:rgba(255,255,255,.07)}
       <div class="demos">
         <a href="mailto:info@mcgmasters.com?subject=MCG%20AI%207%20demo" style="--c:var(--sky)"><b><img class="lg" src="assets/logo_white.webp" alt="MCG"> AI 7 demo</b><span>Private AI →</span></a>
         <a href="mailto:info@mcgmasters.com?subject=MCG%20AI%20Vision%20demo" style="--c:var(--pink)"><b><img class="lg" src="assets/logo_white.webp" alt="MCG"> AI Vision demo</b><span>Video intelligence →</span></a>
-        <a href="mailto:info@mcgmasters.com?subject=AI%20consulting%20and%20training" style="--c:var(--orange)"><b>AI consulting &amp; training</b><span>Services →</span></a>
+        <a href="mailto:info@mcgmasters.com?subject=MCG%20Media%20demo" style="--c:var(--orange)"><b><img class="lg" src="assets/logo_white.webp" alt="MCG"> Media demo</b><span>Video &amp; screens →</span></a>
+        <a href="mailto:info@mcgmasters.com?subject=AI%20consulting%20and%20training" style="--c:var(--blue)"><b>AI consulting &amp; training</b><span>Services →</span></a>
       </div>
       <div class="ctas">
         <a class="btn pri" href="https://calendly.com/husseinajouz/30min" target="_blank" rel="noopener">Book a 30-minute call</a>

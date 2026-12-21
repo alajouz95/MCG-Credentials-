@@ -18,7 +18,7 @@ Plain visits to `thisismcg.com` open with a short scroll intro (a spark explodes
 - Visitors can tap "Skip intro" at any time.
 
 ## MCG AI page
-`ai.html` (thisismcg.com/ai) is the MCG AI division page, built around two products and the services. Order: the promise ("Tell us the problem. We'll solve it with AI."), "What do you need AI to do?" (three routes), MCG AI 7 (private AI: brain diagram, agentic AI, governance, shadow AI detection, then cloud/hybrid/fully private and the specs), MCG AI Vision (video intelligence on local GPUs), "What we can build" (animated industry examples, the `IND` array in the page script), MCG AI Services, the sector table, how we work, the assessment, the group and contact with demo links. NeueCode is not named on the page.
+`ai.html` (thisismcg.com/ai) is the MCG AI division page, built around two products and the services. Order: the promise ("Tell us the problem. We'll solve it with AI."), "What do you need AI to do?" (three routes), MCG AI 7 (private AI: brain diagram, agentic AI, governance, shadow AI detection, then cloud/hybrid/fully private and the specs), MCG AI Vision (video intelligence on local GPUs), MCG Media (video on demand, live, IPTV, digital signage, priority alerts and courses: the NeuePlay platform at mcgmedia.neuecode.com), "What we can build" (animated industry examples, the `IND` array in the page script), MCG AI Services, the sector table, how we work, the assessment, the group and contact with demo links. NeueCode is not named on the page.
 
 ## AI Readiness Assessment
 `assessment/` (thisismcg.com/assessment) is the standalone AI Readiness Assessment for the exhibition screen and phones, in English and Arabic.
