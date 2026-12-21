@@ -252,6 +252,26 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
 .promise{margin-top:26px;max-width:640px;font-weight:700;font-size:clamp(27px,6.8vw,46px);line-height:1.08;letter-spacing:-.035em}
 .promise em{font-style:normal;background:linear-gradient(90deg,var(--sky),var(--pink) 70%,var(--orange));-webkit-background-clip:text;background-clip:text;color:transparent}
 .hero .lede{margin-top:18px}
+/* hero: the three services */
+.trio{margin-top:26px;display:grid;grid-template-columns:1fr;gap:10px;max-width:680px}
+@media (min-width:640px){.trio{grid-template-columns:repeat(3,1fr);gap:12px}}
+.trio a{position:relative;display:grid;grid-template-columns:auto 1fr auto;align-items:center;column-gap:14px;padding:14px 16px;border-radius:18px;background:linear-gradient(160deg,color-mix(in srgb,var(--c) 24%,rgba(7,22,48,.6)),rgba(7,22,48,.62) 72%);box-shadow:inset 0 0 0 1px var(--line),inset 0 2px 0 color-mix(in srgb,var(--c) 80%,transparent);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);text-decoration:none;color:var(--ink);transition:transform .25s,box-shadow .25s}
+.trio a:hover{transform:translateY(-3px);box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--c) 60%,transparent),inset 0 2px 0 var(--c),0 14px 30px rgba(0,0,0,.25)}
+.trio .ti{grid-row:span 2;display:grid;place-items:center;width:40px;height:40px;border-radius:12px;background:color-mix(in srgb,var(--c) 18%,transparent);color:var(--c)}
+.trio .ti svg{width:22px;height:22px}
+.trio small{font-weight:700;font-size:10.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--c)}
+.trio b{grid-column:2;font-weight:800;font-size:17px;letter-spacing:-.01em;white-space:nowrap}
+.trio .ar{grid-column:3;grid-row:1/span 2;width:16px;height:16px;color:var(--c);transition:transform .25s}
+.trio a:hover .ar{transform:translateX(3px)}
+.trio p{display:none}
+@media (min-width:640px){
+  .trio a{grid-template-columns:1fr auto;row-gap:2px;padding:16px 16px 15px;align-content:start}
+  .trio .ti{grid-row:auto;grid-column:1;margin-bottom:10px}
+  .trio .ar{grid-column:2;grid-row:1;align-self:start;margin-top:12px}
+  .trio small,.trio b,.trio p{grid-column:1/-1}
+  .trio p{display:block;margin-top:4px;font-size:12.5px;line-height:1.42;color:var(--mist)}
+}
+.hero .trio + .ctas{margin-top:24px}
 
 /* what we can build */
 .inds{position:relative;margin-top:34px;display:flex;gap:8px;overflow-x:auto;padding:2px 2px 10px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
@@ -469,7 +489,7 @@ a.kb:hover{transform:translateY(-3px);background:rgba(255,255,255,.07)}
 <header class="top" id="top">
   <div class="wrap">
     <a class="brand" href="./?nointro" aria-label="MCG home"><img src="assets/logo_white.webp" alt="MCG"><span>AI</span></a>
-    <nav class="nav" aria-label="Sections"><a href="#start">Find your solution</a><a href="#ai7">Private AI</a><a href="#vision">Video AI</a><a href="#media">Video &amp; screens</a><a href="#services">Services</a><a href="#industries">Industries</a></nav>
+    <nav class="nav" aria-label="Sections"><a href="#start">Find your solution</a><a href="#ai7">AI Brain</a><a href="#vision">Vision</a><a href="#media">Multimedia</a><a href="#services">Services</a><a href="#industries">Industries</a></nav>
     <a class="tbtn" href="#talk">Talk to us</a>
   </div>
 </header>
@@ -483,7 +503,12 @@ a.kb:hover{transform:translateY(-3px);background:rgba(255,255,255,.07)}
     <p class="sub rv" style="--d:.16s">Enterprise AI Transformation</p>
     <p class="promise rv" style="--d:.22s">Tell us the problem.<br><em>We'll solve it with AI.</em></p>
     <p class="lede rv" style="--d:.28s">Three enterprise platforms, each built for a different job, plus the consulting, training and support to make AI work across your organisation.</p>
-    <div class="ctas rv" style="--d:.34s">
+    <div class="trio rv" style="--d:.32s">
+      <a href="#ai7" style="--c:var(--blue)"><span class="ti"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="2.6"/><circle cx="5" cy="6" r="1.8"/><circle cx="19" cy="6" r="1.8"/><circle cx="5" cy="18" r="1.8"/><circle cx="19" cy="18" r="1.8"/><path d="M6.4 7.3l3.7 3M17.6 7.3l-3.7 3M6.4 16.7l3.7-3M17.6 16.7l-3.7-3"/></svg></span><small>The AI Brain</small><b><img class="lg" src="assets/logo_white.webp" alt="MCG"> AI 7</b><p>Private AI that works with your documents, data and systems.</p><svg class="ar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
+      <a href="#vision" style="--c:var(--pink)"><span class="ti"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.6-6.5 10-6.5S22 12 22 12s-3.6 6.5-10 6.5S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg></span><small>Vision</small><b><img class="lg" src="assets/logo_white.webp" alt="MCG"> AI Vision</b><p>Turns the cameras you already have into alerts, counts and insight.</p><svg class="ar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
+      <a href="#media" style="--c:var(--orange)"><span class="ti"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="13" rx="2"/><path d="M10.2 8.3v4.8l4.2-2.4z"/><path d="M8 21h8M12 17v4"/></svg></span><small>Multimedia</small><b><img class="lg" src="assets/logo_white.webp" alt="MCG"> Media</b><p>Video, live TV, digital signage and alerts on every screen.</p><svg class="ar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
+    </div>
+    <div class="ctas rv" style="--d:.38s">
       <a class="btn pri" href="#start">Find the right solution <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg></a>
       <a class="btn sec" href="assessment/">Take the AI Readiness Assessment</a>
     </div>
@@ -507,7 +532,7 @@ a.kb:hover{transform:translateY(-3px);background:rgba(255,255,255,.07)}
 
 <section class="partner" id="ai7">
   <div class="wrap">
-    <p class="k rv">Product 01 · Private AI</p>
+    <p class="k rv">Product 01 · The AI Brain</p>
     <h2 class="rv">Your company's own private AI brain.</h2>
     <p class="intro-p rv">MCG AI 7 is private autonomous intelligence for enterprise. Give it a business task, not just a question. It works with your documents, data, research, operations and software, and runs where you choose: cloud, hybrid or fully private.</p>
     <a class="btn pri cta1 rv" href="mailto:info@mcgmasters.com?subject=MCG%20AI%207%20demo">Request an MCG AI 7 demo <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
@@ -591,7 +616,7 @@ a.kb:hover{transform:translateY(-3px);background:rgba(255,255,255,.07)}
 
 <section class="vis2" id="vision">
   <div class="wrap">
-    <p class="k rv">Product 02 · Video intelligence</p>
+    <p class="k rv">Product 02 · Vision</p>
     <h2 class="rv">Turn your cameras into operational intelligence.</h2>
     <p class="intro-p rv">MCG AI Vision is enterprise video analytics that runs on local GPUs. It connects to compatible IP cameras and turns live feeds into events, counts and alerts for security, safety and operations teams.</p>
     <a class="btn pri pink cta1 rv" href="mailto:info@mcgmasters.com?subject=MCG%20AI%20Vision%20demo">Request an MCG AI Vision demo <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
@@ -615,7 +640,7 @@ a.kb:hover{transform:translateY(-3px);background:rgba(255,255,255,.07)}
 
 <section class="med2" id="media">
   <div class="wrap">
-    <p class="k rv">Product 03 · Video &amp; screens</p>
+    <p class="k rv">Product 03 · Multimedia</p>
     <h2 class="rv">Every screen and every video, from one platform.</h2>
     <p class="intro-p rv">MCG Media brings video on demand, live streaming, TV channels, digital signage and urgent alerts into one platform, with courses and quizzes built in. It's made for screen operators, universities and any organisation that needs to reach people on every screen.</p>
     <a class="btn pri orng cta1 rv" href="mailto:info@mcgmasters.com?subject=MCG%20Media%20demo">Request an MCG Media demo <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
